@@ -1,8 +1,8 @@
 {
   "info": {
-    "totalResultsLocal": 185035,
+    "totalResultsLocal": 185037,
     "totalResultsPC": -1,
-    "total": 185035,
+    "total": 185037,
     "first": 1,
     "last": 25
   },
@@ -90,7 +90,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -425,7 +425,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -720,7 +720,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -1031,7 +1031,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -1350,7 +1350,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -1758,7 +1758,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -2024,6 +2024,291 @@
     {
       "context": "L",
       "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993092014509904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "ger"
+          ],
+          "title": [
+            "Das Signal : Thriller"
+          ],
+          "format": [
+            "398 stran ; 22 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-3-426-56812-5"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Poznanski, Ursula, 1968-$$QPoznanski, Ursula"
+          ],
+          "publisher": [
+            "München : Knaur"
+          ],
+          "mms": [
+            "993092014509904"
+          ],
+          "edition": [
+            "Originalausgabe"
+          ],
+          "genre": [
+            "německé romány",
+            "thrillery (romány)",
+            "German fiction",
+            "thrillers (novels)"
+          ],
+          "place": [
+            "München :"
+          ],
+          "version": [
+            "0"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993092014509904"
+          ],
+          "recordid": [
+            "alma993092014509904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911383203009901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2926347"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "xx0142240"
+          ],
+          "aulast": [
+            "Poznanski"
+          ],
+          "aufirst": [
+            "Ursula"
+          ],
+          "auinit": [
+            "U"
+          ],
+          "au": [
+            "Poznanski, Ursula"
+          ],
+          "creatorfull": [
+            "$$NPoznanski, Ursula$$LPoznanski$$FUrsula$$Rauthor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-3-426-56812-5"
+          ],
+          "cop": [
+            "München"
+          ],
+          "pub": [
+            "Knaur"
+          ],
+          "oclcid": [
+            "(cz prskc)vkol001521534"
+          ],
+          "edition": [
+            "Originalausgabe"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Das Signal : Thriller"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Signal : Thriller /"
+          ],
+          "author": [
+            "Poznanski, Ursula, 1968-"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "AK",
+          "availabilityStatus": "check_holdings",
+          "subLocation": "AK Rakouská knihovna",
+          "subLocationCode": "RAK",
+          "mainLocation": "Academic Library of the University of South Bohemia",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993092014509904",
+          "holdId": "2281070570009904",
+          "holKey": "HoldingResultKey [mid=2281070570009904, libraryId=112771190009904, locationCode=RAK, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "AK",
+            "availabilityStatus": "check_holdings",
+            "subLocation": "AK Rakouská knihovna",
+            "subLocationCode": "RAK",
+            "mainLocation": "Academic Library of the University of South Bohemia",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993092014509904",
+            "holdId": "2281070570009904",
+            "holKey": "HoldingResultKey [mid=2281070570009904, libraryId=112771190009904, locationCode=RAK, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "check_holdings"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993092014509904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9783426568125,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-3-426-56812-5%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "821.112.2-31",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
       "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993091814909904",
       "pnx": {
         "display": {
@@ -2103,7 +2388,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -2433,7 +2718,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -2743,7 +3028,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -3052,7 +3337,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -3367,7 +3652,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -3682,7 +3967,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -3965,6 +4250,7 @@
             "vysokoškolské studium",
             "katolická teologie",
             "písemné prameny",
+            "Školství (organizace výuky a vzdělávání)",
             "České Budějovice (Česko)"
           ]
         },
@@ -3986,7 +4272,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -4082,18 +4368,18 @@
         "bestlocation": {
           "isValidUser": true,
           "organization": "420CARDS_JCU",
-          "libraryCode": "TF",
+          "libraryCode": "AK",
           "availabilityStatus": "available",
-          "subLocation": "studovna",
-          "subLocationCode": "LC99",
-          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "subLocation": "AK (volný výběr)",
+          "subLocationCode": "AKVV",
+          "mainLocation": "Academic Library of the University of South Bohemia",
           "callNumber": "",
           "callNumberType": "8",
           "holdingURL": "OVP",
           "adaptorid": "ALMA_01",
           "ilsApiId": "993090315009904",
-          "holdId": "2280820720009904",
-          "holKey": "HoldingResultKey [mid=2280820720009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "holdId": "2281040370009904",
+          "holKey": "HoldingResultKey [mid=2281040370009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
           "matchForHoldings": [
             {
               "matchOn": "MainLocation",
@@ -4110,6 +4396,36 @@
           "@id": "_:0"
         },
         "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "AK",
+            "availabilityStatus": "available",
+            "subLocation": "AK (volný výběr)",
+            "subLocationCode": "AKVV",
+            "mainLocation": "Academic Library of the University of South Bohemia",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993090315009904",
+            "holdId": "2281040370009904",
+            "holKey": "HoldingResultKey [mid=2281040370009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          },
           {
             "isValidUser": true,
             "organization": "420CARDS_JCU",
@@ -4138,7 +4454,7 @@
             "volumeFilter": null,
             "singleUnavailableItemProcessType": null,
             "boundWith": false,
-            "@id": "_:0"
+            "@id": "_:1"
           }
         ],
         "electronicServices": null,
@@ -4160,10 +4476,10 @@
         "availabilityLinksUrl": [],
         "displayedAvailability": null,
         "displayLocation": true,
-        "additionalLocations": false,
+        "additionalLocations": true,
         "titleRequestableAtItemLevel": false,
         "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
+        "feDisplayOtherLocations": true,
         "almaInstitutionsList": [],
         "recordInstitutionCode": null,
         "recordOwner": "420CARDS_NETWORK",
@@ -4188,6 +4504,16 @@
                 "inst4opac": "420CARDS_JCU",
                 "displayText": null,
                 "@id": "_:0"
+              },
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993090315009904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:1"
               }
             ]
           }
@@ -4309,7 +4635,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -4613,7 +4939,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -4932,7 +5258,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -5253,7 +5579,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -5576,7 +5902,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -5891,7 +6217,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -6215,7 +6541,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -6541,7 +6867,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -6843,7 +7169,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -7149,7 +7475,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -7483,7 +7809,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2928704"
+            "1.2926347"
           ],
           "isDedup": false
         },
@@ -7717,368 +8043,23 @@
           "callNumberBrowseField": "MRF"
         }
       }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993088615009904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "cze"
-          ],
-          "title": [
-            "Řehoř z Nyssy o Trojici"
-          ],
-          "format": [
-            "139 stran ; 21 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-80-267-3479-6"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Řehoř z Nyssy, svatý, asi 335-asi 395$$QŘehoř z Nyssy"
-          ],
-          "publisher": [
-            "V Praze : Vyšehrad"
-          ],
-          "mms": [
-            "993088615009904"
-          ],
-          "contributor": [
-            "Karfíková, Lenka, 1963-$$QKarfíková, Lenka",
-            "Řehoř z Nyssy, svatý, asi 335-asi 395.$$QŘehoř z Nyssy",
-            "Vyšehrad (nakladatelství)$$QVyšehrad (nakladatelství)"
-          ],
-          "addtitle": [
-            "O Trojici"
-          ],
-          "edition": [
-            "Vydání první"
-          ],
-          "series": [
-            "Reflexe$$QReflexe",
-            "Reflexe (Vyšehrad)$$QReflexe (Vyšehrad)"
-          ],
-          "contents": [
-            "Pro Řeky na základě obecných pojmů -- Simpliciovi o víře -- Eustathiovi o Trojici"
-          ],
-          "genre": [
-            "pojednání",
-            "komentovaná vydání",
-            "essays",
-            "annotated editions"
-          ],
-          "includes": [
-            "Řehoř z Nyssy, svatý, asi 335-asi 395. Pro Řeky na základě obecných pojmů. Česky$$QŘehoř z Nyssy, svatý, asi 335-asi 395. Pro Řeky na základě obecných pojmů. Česky",
-            "Řehoř z Nyssy, svatý, asi 335-asi 395. Simpliciovi o víře. Česky$$QŘehoř z Nyssy, svatý, asi 335-asi 395. Simpliciovi o víře. Česky",
-            "Řehoř z Nyssy, svatý, asi 335-asi 395. Eustathiovi o Trojici. Česky$$QŘehoř z Nyssy, svatý, asi 335-asi 395. Eustathiovi o Trojici. Česky"
-          ],
-          "place": [
-            "V Praze :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "4. století",
-            "Trojice",
-            "trinitární teologie -- 4. století",
-            "křesťanská teologie -- 4. století",
-            "křesťanská filozofie -- 4. století",
-            "patristické texty -- 4. století",
-            "řečtí církevní otcové -- 4. století",
-            "Trinity",
-            "trinitology -- 4th century",
-            "Christian theology -- 4th century",
-            "Christian philosophy -- 4th century",
-            "patristic texts -- 4th century",
-            "Greek church fathers -- 4th century"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993088615009904"
-          ],
-          "recordid": [
-            "alma993088615009904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911376708209901"
-          ],
-          "sourcesystem": [
-            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2928704"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDAuthor": [
-            "jn20021204001"
-          ],
-          "originatingSystemIDContributor": [
-            "aun20261310456",
-            "jn19990209342",
-            "aun20261310453",
-            "aun20261310462",
-            "xx0021430"
-          ],
-          "aulast": [
-            "Karfíková"
-          ],
-          "aufirst": [
-            "Lenka"
-          ],
-          "auinit": [
-            "L"
-          ],
-          "au": [
-            "Řehoř z Nyssy"
-          ],
-          "addau": [
-            "Karfíková, Lenka",
-            "Řehoř z Nyssy",
-            "Vyšehrad (nakladatelství)"
-          ],
-          "creatorfull": [
-            "$$NŘehoř z Nyssy$$Rauthor"
-          ],
-          "contributorfull": [
-            "$$NKarfíková, Lenka$$LKarfíková$$FLenka$$Rcontributor",
-            "$$NŘehoř z Nyssy$$Rcontributor"
-          ],
-          "addtitle": [
-            "O Trojici"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-80-267-3479-6"
-          ],
-          "notes": [
-            "Obsahuje bibliografii, bibliografické odkazy a rejstříky"
-          ],
-          "cop": [
-            "V Praze"
-          ],
-          "pub": [
-            "Vyšehrad"
-          ],
-          "oclcid": [
-            "(cz prskc)nkc20263777329"
-          ],
-          "edition": [
-            "Vydání první"
-          ],
-          "seriestitle": [
-            "Reflexe"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Řehoř z Nyssy o Trojici"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Řehoř z Nyssy o Trojici /"
-          ],
-          "author": [
-            "Řehoř z Nyssy, svatý, asi 335-asi 395"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "TF",
-          "availabilityStatus": "available",
-          "subLocation": "studovna",
-          "subLocationCode": "LC99",
-          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993088615009904",
-          "holdId": "2280600740009904",
-          "holKey": "HoldingResultKey [mid=2280600740009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "TF",
-            "availabilityStatus": "available",
-            "subLocation": "studovna",
-            "subLocationCode": "LC99",
-            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993088615009904",
-            "holdId": "2280600740009904",
-            "holKey": "HoldingResultKey [mid=2280600740009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993088615009904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788026734796,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-267-3479-6%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "'0.072",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
     }
   ],
   "timelog": {
-    "BUILD_RESULTS_RETRIVE_FROM_DB": "246",
-    "CALL_SOLR_GET_IDS_LIST": "215",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "569",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "48",
-    "RETRIVE_FROM_DB_COURSE_INFO": "28",
-    "RETRIVE_FROM_DB_RECORDS": "130",
-    "RETRIVE_FROM_DB_RELATIONS": "16",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "485",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "84",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1220",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "2260",
+    "BUILD_RESULTS_RETRIVE_FROM_DB": "225",
+    "CALL_SOLR_GET_IDS_LIST": "250",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "413",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "35",
+    "RETRIVE_FROM_DB_COURSE_INFO": "37",
+    "RETRIVE_FROM_DB_RECORDS": "102",
+    "RETRIVE_FROM_DB_RELATIONS": "30",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "341",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "72",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1249",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "2146",
     "BUILD_BLEND_AND_CACHE_RESULTS": 0,
-    "BUILD_COMBINED_RESULTS_MAP": 3436,
-    "COMBINED_SEARCH_TIME": 3467,
+    "BUILD_COMBINED_RESULTS_MAP": 3188,
+    "COMBINED_SEARCH_TIME": 3235,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8092,11 +8073,11 @@
         },
         {
           "value": "eng",
-          "count": "41862"
+          "count": "41863"
         },
         {
           "value": "ger",
-          "count": "32557"
+          "count": "32558"
         },
         {
           "value": "slo",
@@ -8177,7 +8158,7 @@
         },
         {
           "value": "2026",
-          "count": "201"
+          "count": "202"
         }
       ]
     },
@@ -8186,7 +8167,7 @@
       "values": [
         {
           "value": "books",
-          "count": "185035"
+          "count": "185037"
         }
       ]
     },
@@ -8280,15 +8261,15 @@
       "values": [
         {
           "value": "90 days back",
-          "count": "126"
+          "count": "128"
         },
         {
           "value": "30 days back",
-          "count": "22"
+          "count": "24"
         },
         {
           "value": "07 days back",
-          "count": "6"
+          "count": "7"
         }
       ]
     },
@@ -8297,11 +8278,11 @@
       "values": [
         {
           "value": "9904–112771190009904",
-          "count": "156713"
+          "count": "156715"
         },
         {
           "value": "9904–112771470009904",
-          "count": "37824"
+          "count": "37825"
         }
       ]
     },
@@ -8310,7 +8291,7 @@
       "values": [
         {
           "value": "9904–112771190009904–akvv",
-          "count": "95122"
+          "count": "95123"
         },
         {
           "value": "9904–112771190009904–akskl",
@@ -8318,11 +8299,11 @@
         },
         {
           "value": "9904–112771470009904–lc99",
-          "count": "25521"
+          "count": "25523"
         },
         {
           "value": "9904–112771470009904–lc98",
-          "count": "13193"
+          "count": "13192"
         },
         {
           "value": "9904–112771190009904–frov",
@@ -8338,7 +8319,7 @@
         },
         {
           "value": "9904–112771190009904–rak",
-          "count": "7105"
+          "count": "7106"
         },
         {
           "value": "9904–112771190009904–avcr",
@@ -8395,7 +8376,7 @@
       "values": [
         {
           "value": "available_p",
-          "count": "185035"
+          "count": "185037"
         },
         {
           "value": "open_access",
@@ -8412,7 +8393,7 @@
       "values": [
         {
           "value": "9904",
-          "count": "185035"
+          "count": "185037"
         },
         {
           "value": "9905",
