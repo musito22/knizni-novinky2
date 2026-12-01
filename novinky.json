@@ -1,8 +1,8 @@
 {
   "info": {
-    "totalResultsLocal": 185037,
+    "totalResultsLocal": 185056,
     "totalResultsPC": -1,
-    "total": 185037,
+    "total": 185056,
     "first": 1,
     "last": 25
   },
@@ -90,7 +90,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -425,7 +425,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -720,7 +720,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -1031,7 +1031,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -1350,7 +1350,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -1758,7 +1758,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -2024,7 +2024,7 @@
     {
       "context": "L",
       "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993092014509904",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993091914609904",
       "pnx": {
         "display": {
           "source": [
@@ -2034,55 +2034,83 @@
             "book"
           ],
           "language": [
-            "ger"
+            "eng"
           ],
           "title": [
-            "Das Signal : Thriller"
+            "Israel : what went wrong?"
           ],
           "format": [
-            "398 stran ; 22 cm"
+            "243 stran"
           ],
           "identifier": [
-            "$$CISBN$$V978-3-426-56812-5"
+            "$$CISBN$$V978-1-911717-69-0"
           ],
           "creationdate": [
             "2026"
           ],
           "creator": [
-            "Poznanski, Ursula, 1968-$$QPoznanski, Ursula"
+            "Bartov, Omer, 1954-$$QBartov, Omer"
           ],
           "publisher": [
-            "München : Knaur"
+            "London : Fern Press"
           ],
           "mms": [
-            "993092014509904"
+            "993091914609904"
+          ],
+          "contributor": [
+            "Fern Press$$QFern Press"
           ],
           "edition": [
-            "Originalausgabe"
+            "First published"
           ],
           "genre": [
-            "německé romány",
-            "thrillery (romány)",
-            "German fiction",
-            "thrillers (novels)"
+            "monografie",
+            "monographs"
           ],
           "place": [
-            "München :"
+            "London :"
           ],
           "version": [
             "0"
+          ],
+          "subject": [
+            "20.-21. století",
+            "genocida",
+            "arabsko-izraelské války",
+            "válečné zločiny",
+            "antisemitismus",
+            "sionismus",
+            "politika a vláda",
+            "politická kultura",
+            "sociální struktura",
+            "dějiny",
+            "genocide",
+            "Israel-Arab wars",
+            "war crimes",
+            "antisemitism",
+            "Zionism",
+            "politics and government",
+            "political culture",
+            "social structure",
+            "history",
+            "Izrael",
+            "Palestina",
+            "Gaza (území)",
+            "Israel",
+            "Palestine",
+            "Gaza Strip"
           ]
         },
         "control": {
           "sourcerecordid": [
-            "993092014509904"
+            "993091914609904"
           ],
           "recordid": [
-            "alma993092014509904"
+            "alma993091914609904"
           ],
           "sourceid": "alma",
           "originalsourceid": [
-            "9911383203009901"
+            "9911383288109901"
           ],
           "sourcesystem": [
             "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
@@ -2091,46 +2119,57 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
         "addata": {
           "originatingSystemIDAuthor": [
-            "xx0142240"
+            "xx0038101"
+          ],
+          "originatingSystemIDSubject": [
+            "ge129403",
+            "ge134183",
+            "ge130360"
           ],
           "aulast": [
-            "Poznanski"
+            "Bartov"
           ],
           "aufirst": [
-            "Ursula"
+            "Omer"
           ],
           "auinit": [
-            "U"
+            "O"
           ],
           "au": [
-            "Poznanski, Ursula"
+            "Bartov, Omer"
+          ],
+          "addau": [
+            "Fern Press"
           ],
           "creatorfull": [
-            "$$NPoznanski, Ursula$$LPoznanski$$FUrsula$$Rauthor"
+            "$$NBartov, Omer$$LBartov$$FOmer$$Rauthor"
           ],
           "date": [
             "2026"
           ],
           "isbn": [
-            "978-3-426-56812-5"
+            "978-1-911717-69-0"
+          ],
+          "notes": [
+            "Obsahuje bibliografii a rejstřík"
           ],
           "cop": [
-            "München"
+            "London"
           ],
           "pub": [
-            "Knaur"
+            "Fern Press"
           ],
           "oclcid": [
-            "(cz prskc)vkol001521534"
+            "(cz prskc)003048674"
           ],
           "edition": [
-            "Originalausgabe"
+            "First published"
           ],
           "format": [
             "book"
@@ -2142,15 +2181,15 @@
             "BOOK"
           ],
           "btitle": [
-            "Das Signal : Thriller"
+            "Israel : what went wrong?"
           ]
         },
         "sort": {
           "title": [
-            "Signal : Thriller /"
+            "Israel : what went wrong? /"
           ],
           "author": [
-            "Poznanski, Ursula, 1968-"
+            "Bartov, Omer, 1954-"
           ],
           "creationdate": [
             "2026"
@@ -2166,18 +2205,18 @@
         "bestlocation": {
           "isValidUser": true,
           "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
-          "availabilityStatus": "check_holdings",
-          "subLocation": "AK Rakouská knihovna",
-          "subLocationCode": "RAK",
-          "mainLocation": "Academic Library of the University of South Bohemia",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "sklad",
+          "subLocationCode": "LC98",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
           "callNumber": "",
           "callNumberType": "8",
           "holdingURL": "OVP",
           "adaptorid": "ALMA_01",
-          "ilsApiId": "993092014509904",
-          "holdId": "2281070570009904",
-          "holKey": "HoldingResultKey [mid=2281070570009904, libraryId=112771190009904, locationCode=RAK, callNumber=null]",
+          "ilsApiId": "993091914609904",
+          "holdId": "2281060560009904",
+          "holKey": "HoldingResultKey [mid=2281060560009904, libraryId=112771470009904, locationCode=LC98, callNumber=null]",
           "matchForHoldings": [
             {
               "matchOn": "MainLocation",
@@ -2197,18 +2236,18 @@
           {
             "isValidUser": true,
             "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "check_holdings",
-            "subLocation": "AK Rakouská knihovna",
-            "subLocationCode": "RAK",
-            "mainLocation": "Academic Library of the University of South Bohemia",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "sklad",
+            "subLocationCode": "LC98",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
             "callNumber": "",
             "callNumberType": "8",
             "holdingURL": "OVP",
             "adaptorid": "ALMA_01",
-            "ilsApiId": "993092014509904",
-            "holdId": "2281070570009904",
-            "holKey": "HoldingResultKey [mid=2281070570009904, libraryId=112771190009904, locationCode=RAK, callNumber=null]",
+            "ilsApiId": "993091914609904",
+            "holdId": "2281060560009904",
+            "holKey": "HoldingResultKey [mid=2281060560009904, libraryId=112771470009904, locationCode=LC98, callNumber=null]",
             "matchForHoldings": [
               {
                 "matchOn": "MainLocation",
@@ -2236,7 +2275,7 @@
           "ovp"
         ],
         "availability": [
-          "check_holdings"
+          "available_in_library"
         ],
         "availabilityLinks": [
           "detailsgetit1"
@@ -2267,7 +2306,7 @@
                 "isLinktoOnline": false,
                 "getItTabText": "service_getit",
                 "adaptorid": "ALMA_01",
-                "ilsApiId": "993092014509904",
+                "ilsApiId": "993091914609904",
                 "link": "OVP",
                 "inst4opac": "420CARDS_JCU",
                 "displayText": null,
@@ -2281,13 +2320,13 @@
           {
             "@id": ":_0",
             "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9783426568125,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781911717690,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
             "displayLabel": "thumbnail"
           },
           {
             "@id": ":_1",
             "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-3-426-56812-5%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-1-911717-69-0%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
             "displayLabel": "thumbnail"
           }
         ],
@@ -2301,7 +2340,7 @@
         },
         "bibVirtualBrowseObject": {
           "isVirtualBrowseEnabled": true,
-          "callNumber": "821.112.2-31",
+          "callNumber": "'569.4",
           "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
         }
       }
@@ -2388,7 +2427,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -2718,7 +2757,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -3028,7 +3067,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -3337,7 +3376,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -3425,7 +3464,7 @@
           "isValidUser": true,
           "organization": "420CARDS_JCU",
           "libraryCode": "AK",
-          "availabilityStatus": "unavailable",
+          "availabilityStatus": "available",
           "subLocation": "AK (volný výběr)",
           "subLocationCode": "AKVV",
           "mainLocation": "Academic Library of the University of South Bohemia",
@@ -3456,7 +3495,7 @@
             "isValidUser": true,
             "organization": "420CARDS_JCU",
             "libraryCode": "AK",
-            "availabilityStatus": "unavailable",
+            "availabilityStatus": "available",
             "subLocation": "AK (volný výběr)",
             "subLocationCode": "AKVV",
             "mainLocation": "Academic Library of the University of South Bohemia",
@@ -3494,7 +3533,7 @@
           "ovp"
         ],
         "availability": [
-          "unavailable"
+          "available_in_library"
         ],
         "availabilityLinks": [
           "detailsgetit1"
@@ -3652,7 +3691,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -3745,7 +3784,7 @@
           "isValidUser": true,
           "organization": "420CARDS_JCU",
           "libraryCode": "AK",
-          "availabilityStatus": "unavailable",
+          "availabilityStatus": "available",
           "subLocation": "AK (volný výběr)",
           "subLocationCode": "AKVV",
           "mainLocation": "Academic Library of the University of South Bohemia",
@@ -3776,7 +3815,7 @@
             "isValidUser": true,
             "organization": "420CARDS_JCU",
             "libraryCode": "AK",
-            "availabilityStatus": "unavailable",
+            "availabilityStatus": "available",
             "subLocation": "AK (volný výběr)",
             "subLocationCode": "AKVV",
             "mainLocation": "Academic Library of the University of South Bohemia",
@@ -3814,7 +3853,7 @@
           "ovp"
         ],
         "availability": [
-          "unavailable"
+          "available_in_library"
         ],
         "availabilityLinks": [
           "detailsgetit1"
@@ -3967,7 +4006,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -4046,7 +4085,7 @@
           "isValidUser": true,
           "organization": "420CARDS_JCU",
           "libraryCode": "AK",
-          "availabilityStatus": "unavailable",
+          "availabilityStatus": "available",
           "subLocation": "AK (volný výběr)",
           "subLocationCode": "AKVV",
           "mainLocation": "Academic Library of the University of South Bohemia",
@@ -4077,7 +4116,7 @@
             "isValidUser": true,
             "organization": "420CARDS_JCU",
             "libraryCode": "AK",
-            "availabilityStatus": "unavailable",
+            "availabilityStatus": "available",
             "subLocation": "AK (volný výběr)",
             "subLocationCode": "AKVV",
             "mainLocation": "Academic Library of the University of South Bohemia",
@@ -4115,7 +4154,7 @@
           "ovp"
         ],
         "availability": [
-          "unavailable"
+          "available_in_library"
         ],
         "availabilityLinks": [
           "detailsgetit1"
@@ -4272,7 +4311,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -4368,18 +4407,18 @@
         "bestlocation": {
           "isValidUser": true,
           "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
+          "libraryCode": "TF",
           "availabilityStatus": "available",
-          "subLocation": "AK (volný výběr)",
-          "subLocationCode": "AKVV",
-          "mainLocation": "Academic Library of the University of South Bohemia",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
           "callNumber": "",
           "callNumberType": "8",
           "holdingURL": "OVP",
           "adaptorid": "ALMA_01",
           "ilsApiId": "993090315009904",
-          "holdId": "2281040370009904",
-          "holKey": "HoldingResultKey [mid=2281040370009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+          "holdId": "2280820720009904",
+          "holKey": "HoldingResultKey [mid=2280820720009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
           "matchForHoldings": [
             {
               "matchOn": "MainLocation",
@@ -4396,36 +4435,6 @@
           "@id": "_:0"
         },
         "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "available",
-            "subLocation": "AK (volný výběr)",
-            "subLocationCode": "AKVV",
-            "mainLocation": "Academic Library of the University of South Bohemia",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993090315009904",
-            "holdId": "2281040370009904",
-            "holKey": "HoldingResultKey [mid=2281040370009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          },
           {
             "isValidUser": true,
             "organization": "420CARDS_JCU",
@@ -4454,7 +4463,7 @@
             "volumeFilter": null,
             "singleUnavailableItemProcessType": null,
             "boundWith": false,
-            "@id": "_:1"
+            "@id": "_:0"
           }
         ],
         "electronicServices": null,
@@ -4476,10 +4485,10 @@
         "availabilityLinksUrl": [],
         "displayedAvailability": null,
         "displayLocation": true,
-        "additionalLocations": true,
+        "additionalLocations": false,
         "titleRequestableAtItemLevel": false,
         "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": true,
+        "feDisplayOtherLocations": false,
         "almaInstitutionsList": [],
         "recordInstitutionCode": null,
         "recordOwner": "420CARDS_NETWORK",
@@ -4504,16 +4513,6 @@
                 "inst4opac": "420CARDS_JCU",
                 "displayText": null,
                 "@id": "_:0"
-              },
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993090315009904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:1"
               }
             ]
           }
@@ -4635,7 +4634,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -4711,7 +4710,7 @@
           "isValidUser": true,
           "organization": "420CARDS_JCU",
           "libraryCode": "AK",
-          "availabilityStatus": "available",
+          "availabilityStatus": "unavailable",
           "subLocation": "AK (volný výběr)",
           "subLocationCode": "AKVV",
           "mainLocation": "Academic Library of the University of South Bohemia",
@@ -4742,7 +4741,7 @@
             "isValidUser": true,
             "organization": "420CARDS_JCU",
             "libraryCode": "AK",
-            "availabilityStatus": "available",
+            "availabilityStatus": "unavailable",
             "subLocation": "AK (volný výběr)",
             "subLocationCode": "AKVV",
             "mainLocation": "Academic Library of the University of South Bohemia",
@@ -4780,7 +4779,7 @@
           "ovp"
         ],
         "availability": [
-          "available_in_library"
+          "unavailable"
         ],
         "availabilityLinks": [
           "detailsgetit1"
@@ -4939,7 +4938,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -5258,7 +5257,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -5579,7 +5578,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -5902,7 +5901,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -6217,7 +6216,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -6541,7 +6540,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -6710,7 +6709,21 @@
         "titleRequestableAtItemLevel": false,
         "physicalItemTextCodes": null,
         "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
+        "almaInstitutionsList": [
+          {
+            "getitLink": [
+              {
+                "displayText": "Alma-P",
+                "linkRecordId": "9911378135009901"
+              }
+            ],
+            "instCode": "420CARDS_MUNI",
+            "instName": "Masaryk University",
+            "instId": "9905",
+            "availabilityStatus": "available_in_institution",
+            "envURL": ""
+          }
+        ],
         "recordInstitutionCode": null,
         "recordOwner": "420CARDS_NETWORK",
         "hasFilteredServices": null,
@@ -6867,7 +6880,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -7169,7 +7182,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -7475,7 +7488,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -7809,7 +7822,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2926347"
+            "1.293153"
           ],
           "isDedup": false
         },
@@ -8046,20 +8059,20 @@
     }
   ],
   "timelog": {
-    "BUILD_RESULTS_RETRIVE_FROM_DB": "225",
-    "CALL_SOLR_GET_IDS_LIST": "250",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "413",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "35",
-    "RETRIVE_FROM_DB_COURSE_INFO": "37",
-    "RETRIVE_FROM_DB_RECORDS": "102",
+    "BUILD_RESULTS_RETRIVE_FROM_DB": "351",
+    "CALL_SOLR_GET_IDS_LIST": "179",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "624",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "38",
+    "RETRIVE_FROM_DB_COURSE_INFO": "47",
+    "RETRIVE_FROM_DB_RECORDS": "212",
     "RETRIVE_FROM_DB_RELATIONS": "30",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "341",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "72",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1249",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "2146",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "537",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "87",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1404",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "2570",
     "BUILD_BLEND_AND_CACHE_RESULTS": 0,
-    "BUILD_COMBINED_RESULTS_MAP": 3188,
-    "COMBINED_SEARCH_TIME": 3235,
+    "BUILD_COMBINED_RESULTS_MAP": 4208,
+    "COMBINED_SEARCH_TIME": 4279,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8069,11 +8082,11 @@
       "values": [
         {
           "value": "cze",
-          "count": "110023"
+          "count": "110031"
         },
         {
           "value": "eng",
-          "count": "41863"
+          "count": "41878"
         },
         {
           "value": "ger",
@@ -8081,15 +8094,15 @@
         },
         {
           "value": "slo",
-          "count": "6038"
+          "count": "6036"
         },
         {
           "value": "rus",
-          "count": "5817"
+          "count": "5818"
         },
         {
           "value": "fre",
-          "count": "5409"
+          "count": "5412"
         },
         {
           "value": "lat",
@@ -8097,7 +8110,7 @@
         },
         {
           "value": "pol",
-          "count": "2113"
+          "count": "2114"
         },
         {
           "value": "ita",
@@ -8167,7 +8180,7 @@
       "values": [
         {
           "value": "books",
-          "count": "185037"
+          "count": "185056"
         }
       ]
     },
@@ -8180,7 +8193,7 @@
         },
         {
           "value": "Křesťanství",
-          "count": "4702"
+          "count": "4700"
         },
         {
           "value": "Česko",
@@ -8188,7 +8201,7 @@
         },
         {
           "value": "20. století",
-          "count": "3320"
+          "count": "3321"
         },
         {
           "value": "Ryby. Rybářství. Akvaristika. Nemoci ryb",
@@ -8196,11 +8209,11 @@
         },
         {
           "value": "Náboženství",
-          "count": "2829"
+          "count": "2828"
         },
         {
           "value": "dějiny",
-          "count": "2169"
+          "count": "2170"
         },
         {
           "value": "angličtina",
@@ -8216,7 +8229,7 @@
         },
         {
           "value": "20.-21. století",
-          "count": "1576"
+          "count": "1577"
         },
         {
           "value": "rybářství",
@@ -8244,7 +8257,7 @@
         },
         {
           "value": "entomologie",
-          "count": "1734"
+          "count": "1742"
         },
         {
           "value": "Životní prostředí a jeho ochrana",
@@ -8261,11 +8274,11 @@
       "values": [
         {
           "value": "90 days back",
-          "count": "128"
+          "count": "131"
         },
         {
           "value": "30 days back",
-          "count": "24"
+          "count": "27"
         },
         {
           "value": "07 days back",
@@ -8278,11 +8291,11 @@
       "values": [
         {
           "value": "9904–112771190009904",
-          "count": "156715"
+          "count": "156734"
         },
         {
           "value": "9904–112771470009904",
-          "count": "37825"
+          "count": "37823"
         }
       ]
     },
@@ -8291,19 +8304,19 @@
       "values": [
         {
           "value": "9904–112771190009904–akvv",
-          "count": "95123"
+          "count": "95128"
         },
         {
           "value": "9904–112771190009904–akskl",
-          "count": "30958"
+          "count": "30977"
         },
         {
           "value": "9904–112771470009904–lc99",
-          "count": "25523"
+          "count": "25522"
         },
         {
           "value": "9904–112771470009904–lc98",
-          "count": "13192"
+          "count": "13191"
         },
         {
           "value": "9904–112771190009904–frov",
@@ -8319,11 +8332,11 @@
         },
         {
           "value": "9904–112771190009904–rak",
-          "count": "7106"
+          "count": "7105"
         },
         {
           "value": "9904–112771190009904–avcr",
-          "count": "5310"
+          "count": "5306"
         },
         {
           "value": "9904–112771190009904–daad",
@@ -8376,7 +8389,7 @@
       "values": [
         {
           "value": "available_p",
-          "count": "185037"
+          "count": "185056"
         },
         {
           "value": "open_access",
@@ -8393,15 +8406,15 @@
       "values": [
         {
           "value": "9904",
-          "count": "185037"
+          "count": "185056"
         },
         {
           "value": "9905",
-          "count": "56806"
+          "count": "56822"
         },
         {
           "value": "9908",
-          "count": "9702"
+          "count": "9705"
         },
         {
           "value": "9903",
@@ -8409,7 +8422,7 @@
         },
         {
           "value": "9902",
-          "count": "6332"
+          "count": "6334"
         }
       ]
     }
