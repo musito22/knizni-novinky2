@@ -1,8 +1,8 @@
 {
   "info": {
-    "totalResultsLocal": 185056,
+    "totalResultsLocal": 185045,
     "totalResultsPC": -1,
-    "total": 185056,
+    "total": 185045,
     "first": 1,
     "last": 25
   },
@@ -90,7 +90,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -425,7 +425,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -720,7 +720,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -1031,7 +1031,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -1350,7 +1350,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -1758,7 +1758,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -2119,7 +2119,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -2206,7 +2206,7 @@
           "isValidUser": true,
           "organization": "420CARDS_JCU",
           "libraryCode": "TF",
-          "availabilityStatus": "available",
+          "availabilityStatus": "unavailable",
           "subLocation": "sklad",
           "subLocationCode": "LC98",
           "mainLocation": "the Faculty of Theology J. P. Ondok Library",
@@ -2237,7 +2237,7 @@
             "isValidUser": true,
             "organization": "420CARDS_JCU",
             "libraryCode": "TF",
-            "availabilityStatus": "available",
+            "availabilityStatus": "unavailable",
             "subLocation": "sklad",
             "subLocationCode": "LC98",
             "mainLocation": "the Faculty of Theology J. P. Ondok Library",
@@ -2275,7 +2275,7 @@
           "ovp"
         ],
         "availability": [
-          "available_in_library"
+          "unavailable"
         ],
         "availabilityLinks": [
           "detailsgetit1"
@@ -2427,7 +2427,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -2757,7 +2757,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -3067,7 +3067,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -3376,7 +3376,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -3691,7 +3691,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -4006,7 +4006,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -4311,7 +4311,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -4634,7 +4634,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -4938,7 +4938,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -5257,7 +5257,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -5578,7 +5578,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -5901,7 +5901,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -6216,7 +6216,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -6540,7 +6540,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -6880,7 +6880,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -7182,7 +7182,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -7488,7 +7488,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -7822,7 +7822,7 @@
             "MARC21"
           ],
           "score": [
-            "1.293153"
+            "1.2952533"
           ],
           "isDedup": false
         },
@@ -8059,20 +8059,20 @@
     }
   ],
   "timelog": {
-    "BUILD_RESULTS_RETRIVE_FROM_DB": "351",
-    "CALL_SOLR_GET_IDS_LIST": "179",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "624",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "38",
-    "RETRIVE_FROM_DB_COURSE_INFO": "47",
-    "RETRIVE_FROM_DB_RECORDS": "212",
-    "RETRIVE_FROM_DB_RELATIONS": "30",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "537",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "87",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1404",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "2570",
+    "BUILD_RESULTS_RETRIVE_FROM_DB": "574",
+    "CALL_SOLR_GET_IDS_LIST": "979",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "788",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "39",
+    "RETRIVE_FROM_DB_COURSE_INFO": "33",
+    "RETRIVE_FROM_DB_RECORDS": "121",
+    "RETRIVE_FROM_DB_RELATIONS": "360",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "699",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "89",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1436",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "3788",
     "BUILD_BLEND_AND_CACHE_RESULTS": 0,
-    "BUILD_COMBINED_RESULTS_MAP": 4208,
-    "COMBINED_SEARCH_TIME": 4279,
+    "BUILD_COMBINED_RESULTS_MAP": 5251,
+    "COMBINED_SEARCH_TIME": 5342,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8082,11 +8082,11 @@
       "values": [
         {
           "value": "cze",
-          "count": "110031"
+          "count": "110032"
         },
         {
           "value": "eng",
-          "count": "41878"
+          "count": "41866"
         },
         {
           "value": "ger",
@@ -8180,7 +8180,7 @@
       "values": [
         {
           "value": "books",
-          "count": "185056"
+          "count": "185045"
         }
       ]
     },
@@ -8189,11 +8189,11 @@
       "values": [
         {
           "value": "Beletrie",
-          "count": "5073"
+          "count": "5074"
         },
         {
           "value": "Křesťanství",
-          "count": "4700"
+          "count": "4699"
         },
         {
           "value": "Česko",
@@ -8209,7 +8209,7 @@
         },
         {
           "value": "Náboženství",
-          "count": "2828"
+          "count": "2826"
         },
         {
           "value": "dějiny",
@@ -8217,11 +8217,11 @@
         },
         {
           "value": "angličtina",
-          "count": "2088"
+          "count": "2086"
         },
         {
           "value": "čeština",
-          "count": "2002"
+          "count": "1998"
         },
         {
           "value": "19.-20. století",
@@ -8282,7 +8282,7 @@
         },
         {
           "value": "07 days back",
-          "count": "7"
+          "count": "6"
         }
       ]
     },
@@ -8291,7 +8291,7 @@
       "values": [
         {
           "value": "9904–112771190009904",
-          "count": "156734"
+          "count": "156723"
         },
         {
           "value": "9904–112771470009904",
@@ -8304,7 +8304,7 @@
       "values": [
         {
           "value": "9904–112771190009904–akvv",
-          "count": "95128"
+          "count": "95129"
         },
         {
           "value": "9904–112771190009904–akskl",
@@ -8336,7 +8336,7 @@
         },
         {
           "value": "9904–112771190009904–avcr",
-          "count": "5306"
+          "count": "5294"
         },
         {
           "value": "9904–112771190009904–daad",
@@ -8389,7 +8389,7 @@
       "values": [
         {
           "value": "available_p",
-          "count": "185056"
+          "count": "185045"
         },
         {
           "value": "open_access",
@@ -8406,11 +8406,11 @@
       "values": [
         {
           "value": "9904",
-          "count": "185056"
+          "count": "185045"
         },
         {
           "value": "9905",
-          "count": "56822"
+          "count": "56824"
         },
         {
           "value": "9908",
@@ -8422,7 +8422,7 @@
         },
         {
           "value": "9902",
-          "count": "6334"
+          "count": "6336"
         }
       ]
     }
