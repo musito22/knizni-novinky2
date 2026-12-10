@@ -1,8 +1,8 @@
 {
   "info": {
-    "totalResultsLocal": 185070,
+    "totalResultsLocal": 185075,
     "totalResultsPC": -1,
-    "total": 185070,
+    "total": 185075,
     "first": 1,
     "last": 25
   },
@@ -90,7 +90,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -425,7 +425,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -720,7 +720,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -1031,7 +1031,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -1350,7 +1350,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -1758,7 +1758,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -2114,7 +2114,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -2442,7 +2442,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -2752,7 +2752,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -3057,7 +3057,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -3368,7 +3368,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -3689,7 +3689,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -3996,7 +3996,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -4223,6 +4223,2551 @@
     {
       "context": "L",
       "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096114209904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "cze"
+          ],
+          "title": [
+            "Puer aeternus"
+          ],
+          "format": [
+            "327 stran ; 20 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-262-2464-8"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Franz, Marie-Louise von, 1915-1998$$QFranz, Marie-Louise von"
+          ],
+          "publisher": [
+            "Praha : Portál"
+          ],
+          "mms": [
+            "993096114209904"
+          ],
+          "contributor": [
+            "Vichnar, David, 1983-$$QVichnar, David",
+            "Portál (nakladatelství)$$QPortál (nakladatelství)"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "genre": [
+            "studie"
+          ],
+          "unititle": [
+            "Problem of the puer aeternus. Česky"
+          ],
+          "includes": [
+            "Franz, Marie-Louise von, 1915-1998 Problem of the puer aeternus. Česky$$QFranz, Marie-Louise von, 1915-1998 Problem of the puer aeternus. Česky"
+          ],
+          "place": [
+            "Praha :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "Saint-Exupéry, Antoine de, 1900-1944 Petit prince",
+            "Goetz, Bruno, 1885-1954 Reich ohne Raum",
+            "analytická psychologie",
+            "nevědomí",
+            "archetypy -- psychologické aspekty",
+            "literární postavy -- psychologické aspekty",
+            "interpretace a přijetí literárního díla -- psychologické aspekty",
+            "lidská psychika -- psychologické aspekty",
+            "emoční nezralost",
+            "osobní transformace"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096114209904"
+          ],
+          "recordid": [
+            "alma993096114209904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384401509901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2923"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "jn19990002395"
+          ],
+          "originatingSystemIDSubject": [
+            "aun20261311061",
+            "aun2006373385"
+          ],
+          "originatingSystemIDContributor": [
+            "pag2010583435",
+            "ko2003199531"
+          ],
+          "aulast": [
+            "Franz"
+          ],
+          "aufirst": [
+            "Marie-Louise von"
+          ],
+          "auinit": [
+            "M"
+          ],
+          "au": [
+            "Franz, Marie-Louise von"
+          ],
+          "addau": [
+            "Vichnar, David",
+            "Portál (nakladatelství)"
+          ],
+          "creatorfull": [
+            "$$NFranz, Marie-Louise von$$LFranz$$FMarie-Louise von$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NVichnar, David$$LVichnar$$FDavid$$Rcontributor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-262-2464-8"
+          ],
+          "notes": [
+            "Obsahuje bibliografické odkazy a bibliografii"
+          ],
+          "cop": [
+            "Praha"
+          ],
+          "pub": [
+            "Portál"
+          ],
+          "oclcid": [
+            "(cz prskc)1732187"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Puer aeternus"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Puer aeternus /"
+          ],
+          "author": [
+            "Franz, Marie-Louise von, 1915-1998"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096114209904",
+          "holdId": "2282520420009904",
+          "holKey": "HoldingResultKey [mid=2282520420009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "studovna",
+            "subLocationCode": "LC99",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096114209904",
+            "holdId": "2282520420009904",
+            "holKey": "HoldingResultKey [mid=2282520420009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096114209904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788026224648,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-262-2464-8%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "159.923.5",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096114109904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "cze"
+          ],
+          "title": [
+            "Sourozenecké pasti : jak se vyrovnat s konflikty, rivalitou a narcismem"
+          ],
+          "format": [
+            "159 stran ; 21 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-262-2441-9"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Röhr, Heinz-Peter, 1949-$$QRöhr, Heinz-Peter"
+          ],
+          "publisher": [
+            "Praha : Portál"
+          ],
+          "mms": [
+            "993096114109904"
+          ],
+          "contributor": [
+            "Babka, Petr, 1967-$$QBabka, Petr",
+            "Portál (nakladatelství)$$QPortál (nakladatelství)"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "genre": [
+            "příručky"
+          ],
+          "unititle": [
+            "Schwierige Geschwisterbeziehungen und wie man sie bewältigt. Česky"
+          ],
+          "includes": [
+            "Röhr, Heinz-Peter, 1949- Schwierige Geschwisterbeziehungen und wie man sie bewältigt. Česky$$QRöhr, Heinz-Peter, 1949- Schwierige Geschwisterbeziehungen und wie man sie bewältigt. Česky"
+          ],
+          "place": [
+            "Praha :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "sourozenci -- psychologické aspekty",
+            "rodinné vztahy -- psychologické aspekty",
+            "interpersonální konflikty",
+            "rivalita",
+            "narcismus",
+            "psychická bolest",
+            "patologické závislosti",
+            "ztráta blízké osoby"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096114109904"
+          ],
+          "recordid": [
+            "alma993096114109904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384401409901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2923"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "jo20010084732"
+          ],
+          "originatingSystemIDContributor": [
+            "jx20071016007",
+            "ko2003199531"
+          ],
+          "aulast": [
+            "Röhr"
+          ],
+          "aufirst": [
+            "Heinz-Peter"
+          ],
+          "auinit": [
+            "H"
+          ],
+          "au": [
+            "Röhr, Heinz-Peter"
+          ],
+          "addau": [
+            "Babka, Petr",
+            "Portál (nakladatelství)"
+          ],
+          "creatorfull": [
+            "$$NRöhr, Heinz-Peter$$LRöhr$$FHeinz-Peter$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NBabka, Petr$$LBabka$$FPetr$$Rcontributor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-262-2441-9"
+          ],
+          "notes": [
+            "Obsahuje bibliografii"
+          ],
+          "cop": [
+            "Praha"
+          ],
+          "pub": [
+            "Portál"
+          ],
+          "oclcid": [
+            "(cz prskc)1731849"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Sourozenecké pasti : jak se vyrovnat s konflikty, rivalitou a narcismem"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Sourozenecké pasti : jak se vyrovnat s konflikty, rivalitou a narcismem /"
+          ],
+          "author": [
+            "Röhr, Heinz-Peter, 1949-"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096114109904",
+          "holdId": "2282520380009904",
+          "holKey": "HoldingResultKey [mid=2282520380009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "studovna",
+            "subLocationCode": "LC99",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096114109904",
+            "holdId": "2282520380009904",
+            "holKey": "HoldingResultKey [mid=2282520380009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096114109904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788026224419,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-262-2441-9%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "364.692",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096114009904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "cze"
+          ],
+          "title": [
+            "Hledání rovnováhy : jak žít s hraniční poruchou"
+          ],
+          "format": [
+            "254 stran : ilustrace ; 23 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-262-2442-6"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Fox, Daniel J.$$QFox, Daniel J."
+          ],
+          "publisher": [
+            "Praha : Portál"
+          ],
+          "mms": [
+            "993096114009904"
+          ],
+          "contributor": [
+            "Kopicová, Miroslava$$QKopicová, Miroslava",
+            "Portál (nakladatelství)$$QPortál (nakladatelství)"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "genre": [
+            "příručky"
+          ],
+          "unititle": [
+            "Borderline personality disorder workbook. Česky"
+          ],
+          "includes": [
+            "Fox, Daniel J. Borderline personality disorder workbook. Česky$$QFox, Daniel J. Borderline personality disorder workbook. Česky"
+          ],
+          "place": [
+            "Praha :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "hraniční porucha osobnosti",
+            "psychoterapie",
+            "terapie přijetí a odhodlání",
+            "kognitivně-behaviorální terapie",
+            "autoterapie"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096114009904"
+          ],
+          "recordid": [
+            "alma993096114009904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384401309901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2923"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "xx0351594"
+          ],
+          "originatingSystemIDContributor": [
+            "ko2003199531"
+          ],
+          "aulast": [
+            "Fox"
+          ],
+          "aufirst": [
+            "Daniel J."
+          ],
+          "auinit": [
+            "D"
+          ],
+          "au": [
+            "Fox, Daniel J."
+          ],
+          "addau": [
+            "Kopicová, Miroslava",
+            "Portál (nakladatelství)"
+          ],
+          "creatorfull": [
+            "$$NFox, Daniel J.$$LFox$$FDaniel J.$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NKopicová, Miroslava$$LKopicová$$FMiroslava$$Rcontributor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-262-2442-6"
+          ],
+          "notes": [
+            "Obsahuje bibliografii a bibliografické odkazy"
+          ],
+          "cop": [
+            "Praha"
+          ],
+          "pub": [
+            "Portál"
+          ],
+          "oclcid": [
+            "(cz prskc)016020008990932"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Hledání rovnováhy : jak žít s hraniční poruchou"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Hledání rovnováhy : jak žít s hraniční poruchou /"
+          ],
+          "author": [
+            "Fox, Daniel J."
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096114009904",
+          "holdId": "2282520340009904",
+          "holKey": "HoldingResultKey [mid=2282520340009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "studovna",
+            "subLocationCode": "LC99",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096114009904",
+            "holdId": "2282520340009904",
+            "holKey": "HoldingResultKey [mid=2282520340009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096114009904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788026224426,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-262-2442-6%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "616.89-008.485",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096113909904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "cze"
+          ],
+          "title": [
+            "Hry a výchova v přírodě : vzdělávací a zážitkové programy"
+          ],
+          "format": [
+            "183 stran ; 23 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-262-2030-5"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Bartůněk, Dušan$$QBartůněk, Dušan"
+          ],
+          "publisher": [
+            "Praha : Portál"
+          ],
+          "mms": [
+            "993096113909904"
+          ],
+          "contributor": [
+            "Turčová, Ivana$$QTurčová, Ivana",
+            "Portál (nakladatelství)$$QPortál (nakladatelství)"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "genre": [
+            "příručky"
+          ],
+          "place": [
+            "Praha :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "vzdělávací programy",
+            "výchova v přírodě",
+            "hry v přírodě",
+            "zážitková pedagogika",
+            "pedagogika volného času"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096113909904"
+          ],
+          "recordid": [
+            "alma993096113909904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384401209901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2923"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "xx0002720"
+          ],
+          "originatingSystemIDContributor": [
+            "ola2010591572",
+            "ko2003199531"
+          ],
+          "aulast": [
+            "Bartůněk"
+          ],
+          "aufirst": [
+            "Dušan"
+          ],
+          "auinit": [
+            "D"
+          ],
+          "au": [
+            "Bartůněk, Dušan"
+          ],
+          "addau": [
+            "Turčová, Ivana",
+            "Portál (nakladatelství)"
+          ],
+          "creatorfull": [
+            "$$NBartůněk, Dušan$$LBartůněk$$FDušan$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NTurčová, Ivana$$LTurčová$$FIvana$$Rcontributor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-262-2030-5"
+          ],
+          "notes": [
+            "Obsahuje bibliografické odkazy"
+          ],
+          "cop": [
+            "Praha"
+          ],
+          "pub": [
+            "Portál"
+          ],
+          "oclcid": [
+            "(cz prskc)1732296"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Hry a výchova v přírodě : vzdělávací a zážitkové programy"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Hry a výchova v přírodě : vzdělávací a zážitkové programy /"
+          ],
+          "author": [
+            "Bartůněk, Dušan"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096113909904",
+          "holdId": "2282520300009904",
+          "holKey": "HoldingResultKey [mid=2282520300009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "studovna",
+            "subLocationCode": "LC99",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096113909904",
+            "holdId": "2282520300009904",
+            "holKey": "HoldingResultKey [mid=2282520300009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096113909904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788026220305,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-262-2030-5%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "'035",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096113809904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "cze;lat"
+          ],
+          "title": [
+            "O svatých místech"
+          ],
+          "format": [
+            "185 stran : ilustrace, faksimile ; 21 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-246-6000-4"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Adamnan, svatý, asi 625-704$$QAdamnan"
+          ],
+          "publisher": [
+            "Praha : Univerzita Karlova v Praze, Nakladatelství Karolinum"
+          ],
+          "mms": [
+            "993096113809904"
+          ],
+          "contributor": [
+            "Falátková, Michaela, 1988-$$QFalátková, Michaela",
+            "Nakladatelství Karolinum$$QNakladatelství Karolinum"
+          ],
+          "edition": [
+            "První vydání"
+          ],
+          "genre": [
+            "pojednání",
+            "komentovaná vydání"
+          ],
+          "unititle": [
+            "Locis sanctis. Česky"
+          ],
+          "includes": [
+            "Adamnan, svatý, asi 625-704 Locis sanctis. Česky$$QAdamnan, svatý, asi 625-704 Locis sanctis. Česky"
+          ],
+          "place": [
+            "Praha :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "Adamnan, svatý, asi 625-704",
+            "Arkulf, biskup, činný 7. století",
+            "7. století",
+            "opati -- Irsko -- 7. století",
+            "křesťanští světci -- Irsko -- 7. století",
+            "biskupové -- Francie -- 7. století",
+            "cesty a pobyt -- Izrael -- 7. století",
+            "posvátná místa -- Izrael",
+            "poutní místa -- Izrael",
+            "latinské rukopisy -- Irsko -- 7. století",
+            "geografie náboženství",
+            "Palestina"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096113809904"
+          ],
+          "recordid": [
+            "alma993096113809904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384401109901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2923"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "osd2015861801"
+          ],
+          "originatingSystemIDSubject": [
+            "kup19980000002551",
+            "osd2015861801",
+            "ge130360"
+          ],
+          "originatingSystemIDContributor": [
+            "xx0350846",
+            "ko2003164638"
+          ],
+          "aulast": [
+            "Falátková"
+          ],
+          "aufirst": [
+            "Michaela"
+          ],
+          "auinit": [
+            "M"
+          ],
+          "au": [
+            "Adamnan"
+          ],
+          "addau": [
+            "Falátková, Michaela",
+            "Nakladatelství Karolinum"
+          ],
+          "creatorfull": [
+            "$$NAdamnan$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NFalátková, Michaela$$LFalátková$$FMichaela$$Rcontributor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-246-6000-4"
+          ],
+          "notes": [
+            "Obsahuje bibliografické odkazy, bibliografii a rejstřík"
+          ],
+          "cop": [
+            "Praha"
+          ],
+          "pub": [
+            "Univerzita Karlova v Praze, Nakladatelství Karolinum"
+          ],
+          "oclcid": [
+            "(cz prskc)1728317"
+          ],
+          "edition": [
+            "První vydání"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "O svatých místech"
+          ]
+        },
+        "sort": {
+          "title": [
+            "O svatých místech /"
+          ],
+          "author": [
+            "Adamnan, svatý, asi 625-704"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096113809904",
+          "holdId": "2282520260009904",
+          "holKey": "HoldingResultKey [mid=2282520260009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "studovna",
+            "subLocationCode": "LC99",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096113809904",
+            "holdId": "2282520260009904",
+            "holKey": "HoldingResultKey [mid=2282520260009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096113809904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788024660004,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-246-6000-4%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "911.3%2",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096113709904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "cze"
+          ],
+          "title": [
+            "Mezi kulturou, vírou a školou : vzdělávání žáků z muslimského prostředí v české školní praxi"
+          ],
+          "format": [
+            "223 stran ; 21 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-7325-620-3"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Krupková, Kateřina$$QKrupková, Kateřina"
+          ],
+          "publisher": [
+            "Brno : Nakladatelství Centrum pro studium demokracie a kultury"
+          ],
+          "mms": [
+            "993096113709904"
+          ],
+          "contributor": [
+            "Cvrček, Tomáš, 1977-$$QCvrček, Tomáš",
+            "Nakladatelství Centrum pro studium demokracie a kultury$$QNakladatelství Centrum pro studium demokracie a kultury"
+          ],
+          "addtitle": [
+            "Vzdělávání žáků z muslimského prostředí v české školní praxi"
+          ],
+          "edition": [
+            "1. vydání"
+          ],
+          "genre": [
+            "monografie"
+          ],
+          "place": [
+            "Brno :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "2021-2030",
+            "integrace imigrantů -- Česko",
+            "muslimové -- Česko",
+            "pedagogický výzkum -- Česko -- 2021-2030",
+            "základní školy -- Česko",
+            "děti imigrantů",
+            "integrovaná výchova a vzdělávání",
+            "sociální integrace",
+            "klima školy"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096113709904"
+          ],
+          "recordid": [
+            "alma993096113709904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384401009901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2923"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "pna20241215054"
+          ],
+          "originatingSystemIDContributor": [
+            "xx0252899",
+            "ko20241239686"
+          ],
+          "aulast": [
+            "Krupková"
+          ],
+          "aufirst": [
+            "Kateřina"
+          ],
+          "auinit": [
+            "K"
+          ],
+          "au": [
+            "Krupková, Kateřina"
+          ],
+          "addau": [
+            "Cvrček, Tomáš",
+            "Nakladatelství Centrum pro studium demokracie a kultury"
+          ],
+          "creatorfull": [
+            "$$NKrupková, Kateřina$$LKrupková$$FKateřina$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NCvrček, Tomáš$$LCvrček$$FTomáš$$Rcontributor"
+          ],
+          "addtitle": [
+            "Vzdělávání žáků z muslimského prostředí v české školní praxi"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-7325-620-3"
+          ],
+          "notes": [
+            "Obsahuje bibliografii"
+          ],
+          "cop": [
+            "Brno"
+          ],
+          "pub": [
+            "Nakladatelství Centrum pro studium demokracie a kultury"
+          ],
+          "oclcid": [
+            "(cz prskc)1734226"
+          ],
+          "edition": [
+            "1. vydání"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Mezi kulturou, vírou a školou : vzdělávání žáků z muslimského prostředí v české školní praxi"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Mezi kulturou, vírou a školou : vzdělávání žáků z muslimského prostředí v české školní praxi /"
+          ],
+          "author": [
+            "Krupková, Kateřina"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096113709904",
+          "holdId": "2282520220009904",
+          "holKey": "HoldingResultKey [mid=2282520220009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "studovna",
+            "subLocationCode": "LC99",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096113709904",
+            "holdId": "2282520220009904",
+            "holKey": "HoldingResultKey [mid=2282520220009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096113709904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788073256203,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-7325-620-3%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "28-726.6",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096113609904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "cze"
+          ],
+          "title": [
+            "Partnerské vztahy mladých lidí s poruchou autistického spektra"
+          ],
+          "format": [
+            "200 stran : ilustrace ; 24 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-271-5544-6"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Bazalová, Barbora, 1977-$$QBazalová, Barbora"
+          ],
+          "publisher": [
+            "Praha : Grada"
+          ],
+          "mms": [
+            "993096113609904"
+          ],
+          "contributor": [
+            "Zámečníková, Dana, 1976-$$QZámečníková, Dana",
+            "Hájková, Renata$$QHájková, Renata",
+            "Grada (nakladatelství)$$QGrada (nakladatelství)"
+          ],
+          "edition": [
+            "Vydání 1."
+          ],
+          "series": [
+            "Psyché$$QPsyché",
+            "Psyché (Grada)$$QPsyché (Grada)"
+          ],
+          "genre": [
+            "kolektivní monografie"
+          ],
+          "place": [
+            "Praha :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "mladí lidé",
+            "partnerské vztahy",
+            "autismus",
+            "porucha pozornosti spojená s hyperaktivitou",
+            "obsedantně kompulzivní porucha",
+            "komunikační dovednosti",
+            "sociální dovednosti",
+            "sexualita",
+            "kvalitativní výzkum"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096113609904"
+          ],
+          "recordid": [
+            "alma993096113609904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384400909901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2923"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "xx0046446"
+          ],
+          "originatingSystemIDContributor": [
+            "kn20080316009",
+            "mzk2005304280"
+          ],
+          "aulast": [
+            "Bazalová"
+          ],
+          "aufirst": [
+            "Barbora"
+          ],
+          "auinit": [
+            "B"
+          ],
+          "au": [
+            "Bazalová, Barbora"
+          ],
+          "addau": [
+            "Zámečníková, Dana",
+            "Hájková, Renata",
+            "Grada (nakladatelství)"
+          ],
+          "creatorfull": [
+            "$$NBazalová, Barbora$$LBazalová$$FBarbora$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NZámečníková, Dana$$LZámečníková$$FDana$$Rcontributor",
+            "$$NHájková, Renata$$Rcontributor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-271-5544-6"
+          ],
+          "notes": [
+            "Obsahuje bibliografii a rejstříky"
+          ],
+          "cop": [
+            "Praha"
+          ],
+          "pub": [
+            "Grada"
+          ],
+          "oclcid": [
+            "(cz prskc)001006030"
+          ],
+          "edition": [
+            "Vydání 1."
+          ],
+          "seriestitle": [
+            "Psyché"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Partnerské vztahy mladých lidí s poruchou autistického spektra"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Partnerské vztahy mladých lidí s poruchou autistického spektra /"
+          ],
+          "author": [
+            "Bazalová, Barbora, 1977-"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096113609904",
+          "holdId": "2282520180009904",
+          "holKey": "HoldingResultKey [mid=2282520180009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "studovna",
+            "subLocationCode": "LC99",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096113609904",
+            "holdId": "2282520180009904",
+            "holKey": "HoldingResultKey [mid=2282520180009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096113609904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788027155446,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-271-5544-6%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "303.022",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096113509904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "cze"
+          ],
+          "title": [
+            "Alternativní spiritualita v době antropocénu : příroda, ženství, šamani a indiáni"
+          ],
+          "format": [
+            "327 stran : ilustrace ; 20 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-200-3756-5"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Kapusta, Jan, 1985-$$QKapusta, Jan"
+          ],
+          "publisher": [
+            "Praha : Academia"
+          ],
+          "description": [
+            "Publikace představuje alternativní spiritualitu jako náboženskou odpověď na antropocenní situaci a její výzvy, jež překračují rámec moderního světa a nutí nás kriticky přehodnotit jeho základní předpoklady. Antropocenní spiritualita se zde ukazuje jako výraz nové lidské vnímavosti a citlivosti vůči Zemi a jejím lidským i mimolidským obyvatelům. Představuje snahu o nalezení nové, postantropocentrické orientace v době hlubokých a stále rychleji se odehrávajících změn."
+          ],
+          "mms": [
+            "993096113509904"
+          ],
+          "contributor": [
+            "Kostićová, Zuzana Marie, 1980-$$QKostićová, Zuzana Marie",
+            "Dyndová, Helena, 1989-$$QDyndová, Helena",
+            "Müllerová, Barbora, 1991-$$QMüllerová, Barbora",
+            "Academia (nakladatelství : Česko)$$QAcademia (nakladatelství : Česko)"
+          ],
+          "addtitle": [
+            "Příroda, ženství, šamani a indiáni"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "genre": [
+            "kolektivní monografie"
+          ],
+          "place": [
+            "Praha :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "spiritualita",
+            "alternativní spiritualita antropocén dualismus environmentalismus ekologická krize ženská spiritualita bohyně šamanismus lidové léčitelství indiánská náboženství"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096113509904"
+          ],
+          "recordid": [
+            "alma993096113509904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384400809901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2923"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "hka20211099253"
+          ],
+          "originatingSystemIDContributor": [
+            "xx0219346",
+            "xx0132425",
+            "ko2002101950",
+            "mzk20191022675"
+          ],
+          "aulast": [
+            "Kapusta"
+          ],
+          "aufirst": [
+            "Jan"
+          ],
+          "auinit": [
+            "J"
+          ],
+          "au": [
+            "Kapusta, Jan"
+          ],
+          "addau": [
+            "Kostićová, Zuzana Marie",
+            "Dyndová, Helena",
+            "Müllerová, Barbora",
+            "Academia (nakladatelství : Česko)"
+          ],
+          "creatorfull": [
+            "$$NKapusta, Jan$$LKapusta$$FJan$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NKostićová, Zuzana Marie$$LKostićová$$FZuzana Marie$$Rcontributor",
+            "$$NDyndová, Helena$$Rcontributor",
+            "$$NMüllerová, Barbora$$Rcontributor"
+          ],
+          "addtitle": [
+            "Příroda, ženství, šamani a indiáni"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-200-3756-5"
+          ],
+          "notes": [
+            "Obsahuje bibliografii, bibliografické odkazy a rejstřík"
+          ],
+          "abstract": [
+            "Publikace představuje alternativní spiritualitu jako náboženskou odpověď na antropocenní situaci a její výzvy, jež překračují rámec moderního světa a nutí nás kriticky přehodnotit jeho základní předpoklady. Antropocenní spiritualita se zde ukazuje jako výraz nové lidské vnímavosti a citlivosti vůči Zemi a jejím lidským i mimolidským obyvatelům. Představuje snahu o nalezení nové, postantropocentrické orientace v době hlubokých a stále rychleji se odehrávajících změn."
+          ],
+          "cop": [
+            "Praha"
+          ],
+          "pub": [
+            "Academia"
+          ],
+          "oclcid": [
+            "(cz prskc)kpw21547396"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Alternativní spiritualita v době antropocénu : příroda, ženství, šamani a indiáni"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Alternativní spiritualita v době antropocénu : příroda, ženství, šamani a indiáni /"
+          ],
+          "author": [
+            "Kapusta, Jan, 1985-"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096113509904",
+          "holdId": "2282520140009904",
+          "holKey": "HoldingResultKey [mid=2282520140009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "studovna",
+            "subLocationCode": "LC99",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096113509904",
+            "holdId": "2282520140009904",
+            "holKey": "HoldingResultKey [mid=2282520140009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096113509904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788020037565,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-200-3756-5%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "258|259.2",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
       "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993092315009904",
       "pnx": {
         "display": {
@@ -4307,7 +6852,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -4628,7 +7173,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -4950,7 +7495,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -5272,7 +7817,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2919701"
+            "1.2923"
           ],
           "isDedup": false
         },
@@ -5506,2592 +8051,23 @@
           "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
         }
       }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993091914609904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "eng"
-          ],
-          "title": [
-            "Israel : what went wrong?"
-          ],
-          "format": [
-            "243 stran"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-1-911717-69-0"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Bartov, Omer, 1954-$$QBartov, Omer"
-          ],
-          "publisher": [
-            "London : Fern Press"
-          ],
-          "mms": [
-            "993091914609904"
-          ],
-          "contributor": [
-            "Fern Press$$QFern Press"
-          ],
-          "edition": [
-            "First published"
-          ],
-          "genre": [
-            "monografie",
-            "monographs"
-          ],
-          "place": [
-            "London :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "20.-21. století",
-            "genocida",
-            "arabsko-izraelské války",
-            "válečné zločiny",
-            "antisemitismus",
-            "sionismus",
-            "politika a vláda",
-            "politická kultura",
-            "sociální struktura",
-            "dějiny",
-            "genocide",
-            "Israel-Arab wars",
-            "war crimes",
-            "antisemitism",
-            "Zionism",
-            "politics and government",
-            "political culture",
-            "social structure",
-            "history",
-            "Izrael",
-            "Palestina",
-            "Gaza (území)",
-            "Israel",
-            "Palestine",
-            "Gaza Strip"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993091914609904"
-          ],
-          "recordid": [
-            "alma993091914609904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911383288109901"
-          ],
-          "sourcesystem": [
-            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2919701"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDAuthor": [
-            "xx0038101"
-          ],
-          "originatingSystemIDSubject": [
-            "ge129403",
-            "ge134183",
-            "ge130360"
-          ],
-          "aulast": [
-            "Bartov"
-          ],
-          "aufirst": [
-            "Omer"
-          ],
-          "auinit": [
-            "O"
-          ],
-          "au": [
-            "Bartov, Omer"
-          ],
-          "addau": [
-            "Fern Press"
-          ],
-          "creatorfull": [
-            "$$NBartov, Omer$$LBartov$$FOmer$$Rauthor"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-1-911717-69-0"
-          ],
-          "notes": [
-            "Obsahuje bibliografii a rejstřík"
-          ],
-          "cop": [
-            "London"
-          ],
-          "pub": [
-            "Fern Press"
-          ],
-          "oclcid": [
-            "(cz prskc)003048674"
-          ],
-          "edition": [
-            "First published"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Israel : what went wrong?"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Israel : what went wrong? /"
-          ],
-          "author": [
-            "Bartov, Omer, 1954-"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "TF",
-          "availabilityStatus": "unavailable",
-          "subLocation": "sklad",
-          "subLocationCode": "LC98",
-          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993091914609904",
-          "holdId": "2281060560009904",
-          "holKey": "HoldingResultKey [mid=2281060560009904, libraryId=112771470009904, locationCode=LC98, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "TF",
-            "availabilityStatus": "unavailable",
-            "subLocation": "sklad",
-            "subLocationCode": "LC98",
-            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993091914609904",
-            "holdId": "2281060560009904",
-            "holKey": "HoldingResultKey [mid=2281060560009904, libraryId=112771470009904, locationCode=LC98, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "unavailable"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993091914609904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781911717690,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-1-911717-69-0%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "'569.4",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993091814909904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "ger"
-          ],
-          "title": [
-            "Frieden"
-          ],
-          "format": [
-            "313 stran ; 23 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-3-525-70027-3"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "publisher": [
-            "Göttingen : Vandenhoeck & Ruprecht"
-          ],
-          "mms": [
-            "993091814909904"
-          ],
-          "contributor": [
-            "Altmeyer, Stefan$$QAltmeyer, Stefan",
-            "Grümme, Bernhard, 1962-$$QGrümme, Bernhard",
-            "Hieronymi-Suhner, Jasmine$$QHieronymi-Suhner, Jasmine",
-            "Naurath, Elisabeth, 1965-$$QNaurath, Elisabeth",
-            "Schröder, Bernd, 1965-$$QSchröder, Bernd",
-            "Tacke, Lena$$QTacke, Lena"
-          ],
-          "series": [
-            "Jahrbuch der Religionspädagogik, 0178-3629 ; Band 42 (2026)$$QJahrbuch der Religionspädagogik",
-            "Jahrbuch der Religionspädagogik (JRP)$$QJahrbuch der Religionspädagogik (JRP)"
-          ],
-          "genre": [
-            "sborníky"
-          ],
-          "place": [
-            "Göttingen :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "křesťanství",
-            "náboženská výchova",
-            "mezináboženské vztahy",
-            "krizové situace",
-            "mezinárodní konflikty",
-            "válka a mír",
-            "svoboda"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993091814909904"
-          ],
-          "recordid": [
-            "alma993091814909904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911383006009901"
-          ],
-          "sourcesystem": [
-            "420CARDS_NETWORK"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2919701"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDContributor": [
-            "uk20211112664",
-            "xx0016291",
-            "xx0021909"
-          ],
-          "aulast": [
-            "Altmeyer",
-            "Grümme",
-            "Hieronymi-Suhner",
-            "Naurath",
-            "Schröder",
-            "Tacke"
-          ],
-          "aufirst": [
-            "Stefan",
-            "Bernhard",
-            "Jasmine",
-            "Elisabeth",
-            "Bernd",
-            "Lena"
-          ],
-          "auinit": [
-            "S",
-            "J",
-            "E",
-            "B",
-            "L"
-          ],
-          "addau": [
-            "Altmeyer, Stefan",
-            "Grümme, Bernhard",
-            "Hieronymi-Suhner, Jasmine",
-            "Naurath, Elisabeth",
-            "Schröder, Bernd",
-            "Tacke, Lena"
-          ],
-          "contributorfull": [
-            "$$NAltmeyer, Stefan$$LAltmeyer$$FStefan$$Rcontributor",
-            "$$NGrümme, Bernhard$$Rcontributor",
-            "$$NHieronymi-Suhner, Jasmine$$Rcontributor",
-            "$$NNaurath, Elisabeth$$Rcontributor",
-            "$$NSchröder, Bernd$$Rcontributor",
-            "$$NTacke, Lena$$Rcontributor"
-          ],
-          "date": [
-            "2026 - 2026",
-            "2026"
-          ],
-          "isbn": [
-            "978-3-525-70027-3"
-          ],
-          "notes": [
-            "Obsahuje bibliografické odkazy"
-          ],
-          "cop": [
-            "Göttingen"
-          ],
-          "pub": [
-            "Vandenhoeck & Ruprecht"
-          ],
-          "oclcid": [
-            "(cz-cbkju)000294457",
-            "(aleph)294457jcu01",
-            "(cards)10636067skc"
-          ],
-          "seriestitle": [
-            "Jahrbuch der Religionspädagogik, Band 42 (2026)"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Frieden"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Frieden  /"
-          ],
-          "author": [
-            "Altmeyer, Stefan"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "TF",
-          "availabilityStatus": "available",
-          "subLocation": "sklad",
-          "subLocationCode": "LC98",
-          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993091814909904",
-          "holdId": "2281040670009904",
-          "holKey": "HoldingResultKey [mid=2281040670009904, libraryId=112771470009904, locationCode=LC98, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "TF",
-            "availabilityStatus": "available",
-            "subLocation": "sklad",
-            "subLocationCode": "LC98",
-            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993091814909904",
-            "holdId": "2281040670009904",
-            "holKey": "HoldingResultKey [mid=2281040670009904, libraryId=112771470009904, locationCode=LC98, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993091814909904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9783525700273,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-3-525-70027-3%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "'082",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993091814709904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "eng"
-          ],
-          "title": [
-            "The making of modern hospitals in Central Europe between the Enlightenment and the Second World War"
-          ],
-          "format": [
-            "xiii, 329 stran : ilustrace (částečně barevné) ; 24 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-90-04-75505-5"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "publisher": [
-            "Leiden : Brill"
-          ],
-          "mms": [
-            "993091814709904"
-          ],
-          "contributor": [
-            "Nebřenský, Zdeněk, 1978-$$QNebřenský, Zdeněk",
-            "Tinková, Daniela, 1973-$$QTinková, Daniela"
-          ],
-          "series": [
-            "Clio medica ; Volume 109$$QClio medica",
-            "Clio medica$$QClio medica"
-          ],
-          "genre": [
-            "sborníky",
-            "miscellanea"
-          ],
-          "place": [
-            "Leiden :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "nemocnice",
-            "lékařská péče",
-            "osvícenství",
-            "druhá světová válka (1939-1945)",
-            "Dějiny civilizace. Kulturní dějiny",
-            "hospitals",
-            "medical care",
-            "enlightenment",
-            "World War (1939-1945)",
-            "Evropa střední",
-            "Europe, Central"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993091814709904"
-          ],
-          "recordid": [
-            "alma993091814709904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911383005309901"
-          ],
-          "sourcesystem": [
-            "420CARDS_NETWORK"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2919701"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDSubject": [
-            "ge137882"
-          ],
-          "originatingSystemIDContributor": [
-            "av2015895146",
-            "js20040202006"
-          ],
-          "aulast": [
-            "Nebřenský",
-            "Tinková"
-          ],
-          "aufirst": [
-            "Zdeněk",
-            "Daniela"
-          ],
-          "auinit": [
-            "Z",
-            "D"
-          ],
-          "addau": [
-            "Nebřenský, Zdeněk",
-            "Tinková, Daniela"
-          ],
-          "contributorfull": [
-            "$$NNebřenský, Zdeněk$$LNebřenský$$FZdeněk$$Rcontributor",
-            "$$NTinková, Daniela$$Rcontributor"
-          ],
-          "date": [
-            "2026 - 2026",
-            "2026"
-          ],
-          "isbn": [
-            "978-90-04-75505-5"
-          ],
-          "notes": [
-            "Obsahuje bibliografické odkazy a rejstřík"
-          ],
-          "cop": [
-            "Leiden"
-          ],
-          "pub": [
-            "Brill"
-          ],
-          "seriestitle": [
-            "Clio medica ; Volume 109"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "The making of modern hospitals in Central Europe between the Enlightenment and the Second World War"
-          ]
-        },
-        "sort": {
-          "title": [
-            "making of modern hospitals in Central Europe between the Enlightenment and the Second World War /"
-          ],
-          "author": [
-            "Nebřenský, Zdeněk, 1978-"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
-          "availabilityStatus": "unavailable",
-          "subLocation": "AK (zaměstnanecká výpujčka)",
-          "subLocationCode": "AKZAM",
-          "mainLocation": "Academic Library of the University of South Bohemia",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993091814709904",
-          "holdId": "2281040580009904",
-          "holKey": "HoldingResultKey [mid=2281040580009904, libraryId=112771190009904, locationCode=AKZAM, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "unavailable",
-            "subLocation": "AK (zaměstnanecká výpujčka)",
-            "subLocationCode": "AKZAM",
-            "mainLocation": "Academic Library of the University of South Bohemia",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993091814709904",
-            "holdId": "2281040580009904",
-            "holKey": "HoldingResultKey [mid=2281040580009904, libraryId=112771190009904, locationCode=AKZAM, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "unavailable"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993091814709904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9789004755055,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-90-04-75505-5%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "614.21",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993091313609904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "ger"
-          ],
-          "title": [
-            "Vater Staat : die Armenfürsorge in der Habsburgermonarchie im langen 19. Jahrhundert"
-          ],
-          "format": [
-            "xv, 364 stran : ilustrace (částečně barevné), faksimile ; 22 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-3-631-91486-1"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Stoklásková, Zdeňka, 1963-$$QStoklásková, Zdeňka"
-          ],
-          "publisher": [
-            "Berlin ; Bruxelles ; Chennai ; Lausanne ; New York ; Oxford : Peter Lang"
-          ],
-          "mms": [
-            "993091313609904"
-          ],
-          "addtitle": [
-            "Armenfürsorge in der Habsburgermonarchie im langen 19. Jahrhundert"
-          ],
-          "genre": [
-            "monografie",
-            "monographs"
-          ],
-          "relation": [
-            "$$Cform$$VVater Staat.$$Z993094802109904$$I"
-          ],
-          "place": [
-            "Berlin ; Bruxelles ; Chennai ; Lausanne ; New York ; Oxford :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "19. století",
-            "19th century",
-            "chudoba",
-            "sociální péče",
-            "sociální pomoc",
-            "sociální stát",
-            "Sociální politika. Sociální práce",
-            "poverty",
-            "social care",
-            "social support",
-            "welfare state",
-            "Rakousko (1526-1804)",
-            "Rakousko-Uhersko",
-            "Austrian monarchy (1526-1804)",
-            "Austro-Hungarian Monarchy"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993091313609904"
-          ],
-          "recordid": [
-            "alma993091313609904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911382203509901"
-          ],
-          "sourcesystem": [
-            "420CARDS_NETWORK"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2919701"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDAuthor": [
-            "mzk2005271935"
-          ],
-          "originatingSystemIDSubject": [
-            "ge130613",
-            "ge487180"
-          ],
-          "aulast": [
-            "Stoklásková"
-          ],
-          "aufirst": [
-            "Zdeňka"
-          ],
-          "auinit": [
-            "Z"
-          ],
-          "au": [
-            "Stoklásková, Zdeňka"
-          ],
-          "creatorfull": [
-            "$$NStoklásková, Zdeňka$$LStoklásková$$FZdeňka$$Rauthor"
-          ],
-          "addtitle": [
-            "Armenfürsorge in der Habsburgermonarchie im langen 19. Jahrhundert"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-3-631-91486-1"
-          ],
-          "notes": [
-            "Obsahuje bibliografické odkazy a rejstřík"
-          ],
-          "cop": [
-            "Berlin"
-          ],
-          "pub": [
-            "Peter Lang"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Vater Staat : die Armenfürsorge in der Habsburgermonarchie im langen 19. Jahrhundert"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Vater Staat : die Armenfürsorge in der Habsburgermonarchie im langen 19. Jahrhundert /"
-          ],
-          "author": [
-            "Stoklásková, Zdeňka, 1963-"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
-          "availabilityStatus": "unavailable",
-          "subLocation": "AK (zaměstnanecká výpujčka)",
-          "subLocationCode": "AKZAM",
-          "mainLocation": "Academic Library of the University of South Bohemia",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993091313609904",
-          "holdId": "2280920150009904",
-          "holKey": "HoldingResultKey [mid=2280920150009904, libraryId=112771190009904, locationCode=AKZAM, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "unavailable",
-            "subLocation": "AK (zaměstnanecká výpujčka)",
-            "subLocationCode": "AKZAM",
-            "mainLocation": "Academic Library of the University of South Bohemia",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993091313609904",
-            "holdId": "2280920150009904",
-            "holKey": "HoldingResultKey [mid=2280920150009904, libraryId=112771190009904, locationCode=AKZAM, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "unavailable"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993091313609904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9783631914861,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-3-631-91486-1%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "364-3",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993091015009904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "spa"
-          ],
-          "title": [
-            "Dimensiones B1 : libro de clase"
-          ],
-          "format": [
-            "158 stran : barevné ilustrace, portréty ; 29 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-84-9081-966-1"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Coto Bautista, Vanessa$$QCoto Bautista, Vanessa"
-          ],
-          "publisher": [
-            "Madrid : Edelsa"
-          ],
-          "mms": [
-            "993091015009904"
-          ],
-          "contributor": [
-            "Turza Ferré, Anna$$QTurza Ferré, Anna"
-          ],
-          "addtitle": [
-            "Libro de clase"
-          ],
-          "edition": [
-            "1.ª edición"
-          ],
-          "series": [
-            "Curso de español lengua extranjera$$QCurso de español lengua extranjera"
-          ],
-          "genre": [
-            "jazykové učebnice, texty, příručky (B)",
-            "language textbooks, texts, handbooks (B)"
-          ],
-          "place": [
-            "Madrid :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "španělština",
-            "mluvnice",
-            "slovní zásoba",
-            "jazyková akvizice",
-            "jazyková výuka",
-            "Španělština - jazyk",
-            "Spanish language",
-            "grammar",
-            "vocabulary",
-            "language acquisition",
-            "language teaching and learning"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993091015009904"
-          ],
-          "recordid": [
-            "alma993091015009904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911381614009901"
-          ],
-          "sourcesystem": [
-            "420CARDS_NETWORK"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2919701"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDAuthor": [
-            "pna2016920622"
-          ],
-          "originatingSystemIDContributor": [
-            "pna2016920626"
-          ],
-          "aulast": [
-            "Coto Bautista"
-          ],
-          "aufirst": [
-            "Vanessa"
-          ],
-          "auinit": [
-            "V"
-          ],
-          "au": [
-            "Coto Bautista, Vanessa"
-          ],
-          "addau": [
-            "Turza Ferré, Anna"
-          ],
-          "creatorfull": [
-            "$$NCoto Bautista, Vanessa$$LCoto Bautista$$FVanessa$$Rauthor"
-          ],
-          "contributorfull": [
-            "$$NTurza Ferré, Anna$$LTurza Ferré$$FAnna$$Rcontributor"
-          ],
-          "addtitle": [
-            "Libro de clase"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-84-9081-966-1"
-          ],
-          "cop": [
-            "Madrid"
-          ],
-          "pub": [
-            "Edelsa"
-          ],
-          "edition": [
-            "1.ª edición"
-          ],
-          "seriestitle": [
-            "Curso de español lengua extranjera"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Dimensiones B1 : libro de clase"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Dimensiones B1 : libro de clase /"
-          ],
-          "author": [
-            "Coto Bautista, Vanessa"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
-          "availabilityStatus": "available",
-          "subLocation": "AK (volný výběr)",
-          "subLocationCode": "AKVV",
-          "mainLocation": "Academic Library of the University of South Bohemia",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993091015009904",
-          "holdId": "2280890730009904",
-          "holKey": "HoldingResultKey [mid=2280890730009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "available",
-            "subLocation": "AK (volný výběr)",
-            "subLocationCode": "AKVV",
-            "mainLocation": "Academic Library of the University of South Bohemia",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993091015009904",
-            "holdId": "2280890730009904",
-            "holKey": "HoldingResultKey [mid=2280890730009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993091015009904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788490819661,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-84-9081-966-1%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "811.134.2",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993091014709904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "spa"
-          ],
-          "title": [
-            "Experiencias latinas A1-A2 : libro de clase"
-          ],
-          "format": [
-            "191 stran : barevné ilustrace, portréty ; 29 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-84-9081-974-6"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Alonso, Encina$$QAlonso, Encina"
-          ],
-          "publisher": [
-            "Madrid : Edelsa"
-          ],
-          "mms": [
-            "993091014709904"
-          ],
-          "contributor": [
-            "Alonso, Geni$$QAlonso, Geni",
-            "Ortiz Pérez, Susana$$QOrtiz Pérez, Susana",
-            "Ledesma, Erika$$QLedesma, Erika"
-          ],
-          "addtitle": [
-            "Libro de clase"
-          ],
-          "edition": [
-            "1.ª edición"
-          ],
-          "series": [
-            "Curso de español lengua extranjera$$QCurso de español lengua extranjera"
-          ],
-          "genre": [
-            "jazykové učebnice, texty, příručky (A)",
-            "language textbooks, texts, handbooks (A)"
-          ],
-          "place": [
-            "Madrid :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "španělština",
-            "mluvnice",
-            "jazyková výuka",
-            "Španělština - jazyk",
-            "Spanish language",
-            "grammar",
-            "language teaching and learning"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993091014709904"
-          ],
-          "recordid": [
-            "alma993091014709904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911381613509901"
-          ],
-          "sourcesystem": [
-            "420CARDS_NETWORK"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2919701"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDAuthor": [
-            "vse2014826894"
-          ],
-          "originatingSystemIDContributor": [
-            "utb20201066507",
-            "utb20201066406"
-          ],
-          "aulast": [
-            "Alonso"
-          ],
-          "aufirst": [
-            "Encina"
-          ],
-          "auinit": [
-            "E"
-          ],
-          "au": [
-            "Alonso, Encina"
-          ],
-          "addau": [
-            "Alonso, Geni",
-            "Ortiz Pérez, Susana",
-            "Ledesma, Erika"
-          ],
-          "creatorfull": [
-            "$$NAlonso, Encina$$LAlonso$$FEncina$$Rauthor"
-          ],
-          "contributorfull": [
-            "$$NAlonso, Geni$$LAlonso$$FGeni$$Rcontributor",
-            "$$NOrtiz Pérez, Susana$$Rcontributor",
-            "$$NLedesma, Erika$$Rcontributor"
-          ],
-          "addtitle": [
-            "Libro de clase"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-84-9081-974-6"
-          ],
-          "cop": [
-            "Madrid"
-          ],
-          "pub": [
-            "Edelsa"
-          ],
-          "edition": [
-            "1.ª edición"
-          ],
-          "seriestitle": [
-            "Curso de español lengua extranjera"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Experiencias latinas A1-A2 : libro de clase"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Experiencias latinas A1-A2 : libro de clase /"
-          ],
-          "author": [
-            "Alonso, Encina"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
-          "availabilityStatus": "available",
-          "subLocation": "AK (volný výběr)",
-          "subLocationCode": "AKVV",
-          "mainLocation": "Academic Library of the University of South Bohemia",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993091014709904",
-          "holdId": "2280890610009904",
-          "holKey": "HoldingResultKey [mid=2280890610009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "available",
-            "subLocation": "AK (volný výběr)",
-            "subLocationCode": "AKVV",
-            "mainLocation": "Academic Library of the University of South Bohemia",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993091014709904",
-            "holdId": "2280890610009904",
-            "holKey": "HoldingResultKey [mid=2280890610009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993091014709904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788490819746,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-84-9081-974-6%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "811.134.2",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993091014609904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "spa"
-          ],
-          "title": [
-            "Gramática de la experiencia : B1+B2"
-          ],
-          "format": [
-            "176 stran : ilustrace (převážně barevné) ; 29 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-84-9081-972-2"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Real Espinosa, Juan Manuel$$QReal Espinosa, Juan Manuel"
-          ],
-          "publisher": [
-            "Madrid : Edelsa"
-          ],
-          "mms": [
-            "993091014609904"
-          ],
-          "contributor": [
-            "Maya, Miguel Ángel$$QMaya, Miguel Ángel"
-          ],
-          "addtitle": [
-            "B1+B2"
-          ],
-          "edition": [
-            "1.ª edición"
-          ],
-          "genre": [
-            "jazykové učebnice, texty, příručky (B)",
-            "language textbooks, texts, handbooks (B)"
-          ],
-          "place": [
-            "Madrid :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "španělština",
-            "mluvnice",
-            "jazyková výuka",
-            "Španělština - jazyk",
-            "Spanish language",
-            "grammar",
-            "language teaching and learning"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993091014609904"
-          ],
-          "recordid": [
-            "alma993091014609904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911381613409901"
-          ],
-          "sourcesystem": [
-            "420CARDS_NETWORK"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2919701"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "aulast": [
-            "Real Espinosa"
-          ],
-          "aufirst": [
-            "Juan Manuel"
-          ],
-          "auinit": [
-            "J"
-          ],
-          "au": [
-            "Real Espinosa, Juan Manuel"
-          ],
-          "addau": [
-            "Maya, Miguel Ángel"
-          ],
-          "creatorfull": [
-            "$$NReal Espinosa, Juan Manuel$$LReal Espinosa$$FJuan Manuel$$Rauthor"
-          ],
-          "contributorfull": [
-            "$$NMaya, Miguel Ángel$$LMaya$$FMiguel Ángel$$Rcontributor"
-          ],
-          "addtitle": [
-            "B1+B2"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-84-9081-972-2"
-          ],
-          "cop": [
-            "Madrid"
-          ],
-          "pub": [
-            "Edelsa"
-          ],
-          "edition": [
-            "1.ª edición"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Gramática de la experiencia : B1+B2"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Gramática de la experiencia : B1+B2 /"
-          ],
-          "author": [
-            "Real Espinosa, Juan Manuel"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
-          "availabilityStatus": "available",
-          "subLocation": "AK (volný výběr)",
-          "subLocationCode": "AKVV",
-          "mainLocation": "Academic Library of the University of South Bohemia",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993091014609904",
-          "holdId": "2280890570009904",
-          "holKey": "HoldingResultKey [mid=2280890570009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "available",
-            "subLocation": "AK (volný výběr)",
-            "subLocationCode": "AKVV",
-            "mainLocation": "Academic Library of the University of South Bohemia",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993091014609904",
-            "holdId": "2280890570009904",
-            "holKey": "HoldingResultKey [mid=2280890570009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993091014609904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788490819722,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-84-9081-972-2%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "811 134 2",
-          "callNumberBrowseField": "MRF"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993090315009904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "cze"
-          ],
-          "title": [
-            "Léta nadějí, hledání a budování : první desetiletí Teologické fakulty Jihočeské univerzity v Českých Budějovicích"
-          ],
-          "format": [
-            "218 stran : ilustrace ; 22 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-80-7694-172-4"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Ehrlichová, Magdalena$$QEhrlichová, Magdalena"
-          ],
-          "publisher": [
-            "České Budějovice : Nakladatelství Jihočeské univerzity v Českých Budějovicích"
-          ],
-          "mms": [
-            "993090315009904"
-          ],
-          "contributor": [
-            "Kašný, Jiří, 1958-$$QKašný, Jiří",
-            "Machula, Tomáš, 1971-$$QMachula, Tomáš",
-            "Novotný, Miroslav, 1958-$$QNovotný, Miroslav",
-            "Nakladatelství Jihočeské univerzity v Českých Budějovicích$$QNakladatelství Jihočeské univerzity v Českých Budějovicích"
-          ],
-          "edition": [
-            "Vydání první"
-          ],
-          "series": [
-            "Episteme: Historia$$QEpisteme: Historia",
-            "Episteme$$QEpisteme"
-          ],
-          "genre": [
-            "kolektivní monografie"
-          ],
-          "place": [
-            "České Budějovice :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "Jihočeská univerzita Teologická fakulta",
-            "1991-2010",
-            "teologické fakulty",
-            "vysokoškolské studium",
-            "katolická teologie",
-            "písemné prameny",
-            "Školství (organizace výuky a vzdělávání)",
-            "České Budějovice (Česko)"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993090315009904"
-          ],
-          "recordid": [
-            "alma993090315009904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911380612709901"
-          ],
-          "sourcesystem": [
-            "420CARDS_NETWORK"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2919701"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDSubject": [
-            "ge131699",
-            "kn20010710224"
-          ],
-          "originatingSystemIDContributor": [
-            "xx0007888",
-            "xx0007359",
-            "jn20010309673",
-            "ko20261302683"
-          ],
-          "aulast": [
-            "Ehrlichová"
-          ],
-          "aufirst": [
-            "Magdalena"
-          ],
-          "auinit": [
-            "M"
-          ],
-          "au": [
-            "Ehrlichová, Magdalena"
-          ],
-          "addau": [
-            "Kašný, Jiří",
-            "Machula, Tomáš",
-            "Novotný, Miroslav",
-            "Nakladatelství Jihočeské univerzity v Českých Budějovicích"
-          ],
-          "creatorfull": [
-            "$$NEhrlichová, Magdalena$$LEhrlichová$$FMagdalena$$Rauthor"
-          ],
-          "contributorfull": [
-            "$$NKašný, Jiří$$LKašný$$FJiří$$Rcontributor",
-            "$$NMachula, Tomáš$$Rcontributor",
-            "$$NNovotný, Miroslav$$Rcontributor"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-80-7694-172-4"
-          ],
-          "notes": [
-            "Obsahuje bibliografie, bibliografické odkazy a rejstřík"
-          ],
-          "cop": [
-            "České Budějovice"
-          ],
-          "pub": [
-            "Nakladatelství Jihočeské univerzity v Českých Budějovicích"
-          ],
-          "edition": [
-            "Vydání první"
-          ],
-          "seriestitle": [
-            "Episteme: Historia"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Léta nadějí, hledání a budování : první desetiletí Teologické fakulty Jihočeské univerzity v Českých Budějovicích"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Léta nadějí, hledání a budování : první desetiletí Teologické fakulty Jihočeské univerzity v Českých Budějovicích /"
-          ],
-          "author": [
-            "Ehrlichová, Magdalena"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
-          "availabilityStatus": "available",
-          "subLocation": "AK (volný výběr)",
-          "subLocationCode": "AKVV",
-          "mainLocation": "Academic Library of the University of South Bohemia",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993090315009904",
-          "holdId": "2281040370009904",
-          "holKey": "HoldingResultKey [mid=2281040370009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "available",
-            "subLocation": "AK (volný výběr)",
-            "subLocationCode": "AKVV",
-            "mainLocation": "Academic Library of the University of South Bohemia",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993090315009904",
-            "holdId": "2281040370009904",
-            "holKey": "HoldingResultKey [mid=2281040370009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          },
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "TF",
-            "availabilityStatus": "available",
-            "subLocation": "studovna",
-            "subLocationCode": "LC99",
-            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993090315009904",
-            "holdId": "2280820720009904",
-            "holKey": "HoldingResultKey [mid=2280820720009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:1"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": true,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": true,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993090315009904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              },
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993090315009904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:1"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788076941724,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-7694-172-4%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "'437.319",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
     }
   ],
   "timelog": {
-    "BUILD_RESULTS_RETRIVE_FROM_DB": "265",
-    "CALL_SOLR_GET_IDS_LIST": "171",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "493",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "45",
-    "RETRIVE_FROM_DB_COURSE_INFO": "31",
-    "RETRIVE_FROM_DB_RECORDS": "136",
-    "RETRIVE_FROM_DB_RELATIONS": "14",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "411",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "82",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1143",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "2083",
-    "BUILD_BLEND_AND_CACHE_RESULTS": 1,
-    "BUILD_COMBINED_RESULTS_MAP": 3334,
-    "COMBINED_SEARCH_TIME": 3393,
+    "BUILD_RESULTS_RETRIVE_FROM_DB": "1123",
+    "CALL_SOLR_GET_IDS_LIST": "1099",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "752",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "157",
+    "RETRIVE_FROM_DB_COURSE_INFO": "38",
+    "RETRIVE_FROM_DB_RECORDS": "453",
+    "RETRIVE_FROM_DB_RELATIONS": "454",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "642",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "110",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1772",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "4758",
+    "BUILD_BLEND_AND_CACHE_RESULTS": 0,
+    "BUILD_COMBINED_RESULTS_MAP": 6361,
+    "COMBINED_SEARCH_TIME": 6472,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8101,7 +8077,7 @@
       "values": [
         {
           "value": "cze",
-          "count": "110050"
+          "count": "110058"
         },
         {
           "value": "eng",
@@ -8109,7 +8085,7 @@
         },
         {
           "value": "ger",
-          "count": "32557"
+          "count": "32556"
         },
         {
           "value": "slo",
@@ -8117,7 +8093,7 @@
         },
         {
           "value": "rus",
-          "count": "5818"
+          "count": "5817"
         },
         {
           "value": "fre",
@@ -8125,7 +8101,7 @@
         },
         {
           "value": "lat",
-          "count": "2257"
+          "count": "2258"
         },
         {
           "value": "pol",
@@ -8190,7 +8166,7 @@
         },
         {
           "value": "2026",
-          "count": "214"
+          "count": "222"
         }
       ]
     },
@@ -8199,7 +8175,7 @@
       "values": [
         {
           "value": "books",
-          "count": "185070"
+          "count": "185075"
         }
       ]
     },
@@ -8220,7 +8196,7 @@
         },
         {
           "value": "20. století",
-          "count": "3321"
+          "count": "3322"
         },
         {
           "value": "Ryby. Rybářství. Akvaristika. Nemoci ryb",
@@ -8276,7 +8252,7 @@
         },
         {
           "value": "entomologie",
-          "count": "1749"
+          "count": "1742"
         },
         {
           "value": "Životní prostředí a jeho ochrana",
@@ -8293,15 +8269,15 @@
       "values": [
         {
           "value": "90 days back",
-          "count": "147"
+          "count": "157"
         },
         {
           "value": "30 days back",
-          "count": "30"
+          "count": "43"
         },
         {
           "value": "07 days back",
-          "count": "14"
+          "count": "24"
         }
       ]
     },
@@ -8310,11 +8286,11 @@
       "values": [
         {
           "value": "9904–112771190009904",
-          "count": "156737"
+          "count": "156733"
         },
         {
           "value": "9904–112771470009904",
-          "count": "37835"
+          "count": "37844"
         }
       ]
     },
@@ -8323,7 +8299,7 @@
       "values": [
         {
           "value": "9904–112771190009904–akvv",
-          "count": "95129"
+          "count": "95134"
         },
         {
           "value": "9904–112771190009904–akskl",
@@ -8331,11 +8307,11 @@
         },
         {
           "value": "9904–112771470009904–lc99",
-          "count": "25534"
+          "count": "25542"
         },
         {
           "value": "9904–112771470009904–lc98",
-          "count": "13191"
+          "count": "13192"
         },
         {
           "value": "9904–112771190009904–frov",
@@ -8355,7 +8331,7 @@
         },
         {
           "value": "9904–112771190009904–avcr",
-          "count": "5280"
+          "count": "5268"
         },
         {
           "value": "9904–112771190009904–daad",
@@ -8408,7 +8384,7 @@
       "values": [
         {
           "value": "available_p",
-          "count": "185070"
+          "count": "185075"
         },
         {
           "value": "open_access",
@@ -8425,7 +8401,7 @@
       "values": [
         {
           "value": "9904",
-          "count": "185070"
+          "count": "185075"
         },
         {
           "value": "9905",
