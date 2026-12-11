@@ -1,8 +1,8 @@
 {
   "info": {
-    "totalResultsLocal": 185075,
+    "totalResultsLocal": 185077,
     "totalResultsPC": -1,
-    "total": 185075,
+    "total": 185077,
     "first": 1,
     "last": 25
   },
@@ -90,7 +90,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -425,7 +425,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -720,7 +720,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -1031,7 +1031,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -1350,7 +1350,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -1758,7 +1758,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -2024,6 +2024,589 @@
     {
       "context": "L",
       "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096014809904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "slo"
+          ],
+          "title": [
+            "Malá flóra Slovenska : kľúč na určovanie cievnatých rastlín"
+          ],
+          "format": [
+            "1205 stran : ilustrace ; 24 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-224-2130-0;$$CISBN$$V978-80-200-3745-9"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Baranec, Tibor, 1952-$$QBaranec, Tibor"
+          ],
+          "publisher": [
+            "Bratislava : VEDA, vydavateľstvo Slovenskej akadémie vied ; Praha : Nakladatelství Academia"
+          ],
+          "mms": [
+            "993096014809904"
+          ],
+          "contributor": [
+            "Benčať, František, 1929-2010$$QBenčať, František",
+            "Bernátová, Dana, 1947-$$QBernátová, Dana",
+            "Bureš, Petr, 1963-$$QBureš, Petr",
+            "Dančák, Martin, 1974-$$QDančák, Martin",
+            "Danihelka, Jiří, 1968-$$QDanihelka, Jiří",
+            "Ekrt, Libor, 1978-$$QEkrt, Libor",
+            "Eliáš, Pavol, 1973-$$QEliáš, Pavol",
+            "Feráková, Viera, 1938-2023$$QFeráková, Viera",
+            "Filippov, Petr, 1977-$$QFilippov, Petr",
+            "Goliašová, Kornélia, 1947-$$QGoliašová, Kornélia",
+            "Grulich, Vít, 1956-2022$$QGrulich, Vít",
+            "Havlíček, Petr$$QHavlíček, Petr",
+            "Hodálová, Iva, 1964-$$QHodálová, Iva",
+            "Hrčka, Daniel, 1976-$$QHrčka, Daniel",
+            "Hrouda, Lubomír, 1945-$$QHrouda, Lubomír",
+            "Hroudová, Zdenka, 1944-$$QHroudová, Zdenka",
+            "Chrtek, Jindřich, 1966-$$QChrtek, Jindřich",
+            "Jehlík, Vladimír, 1940-2019$$QJehlík, Vladimír",
+            "Kaplan, Zdeněk$$QKaplan, Zdeněk",
+            "Király, Gergely, 1973-$$QKirály, Gergely",
+            "Kirschner, Jan, 1955-$$QKirschner, Jan",
+            "Kliment, Ján, 1954-$$QKliment, Ján",
+            "Kmeťová, Eva, 1942-2019$$QKmeťová, Eva",
+            "Kobrlová, Lucie, 1990-$$QKobrlová, Lucie",
+            "Kochjarová, Judita$$QKochjarová, Judita",
+            "Kolník, Martin$$QKolník, Martin",
+            "Koutecký, Petr, 1978-$$QKoutecký, Petr",
+            "Kubát, Karel, 1941-$$QKubát, Karel",
+            "Kučera, Jaromír, 1977-$$QKučera, Jaromír",
+            "Kučera, Peter$$QKučera, Peter",
+            "Lepší, Martin, 1977-$$QLepší, Martin",
+            "Lepší, Petr, 1981-$$QLepší, Petr",
+            "Letz, Dominik Roman, 1969-$$QLetz, Dominik Roman",
+            "Marhold, Karol, 1959-$$QMarhold, Karol",
+            "Mártonfi, Pavol, 1964-$$QMártonfi, Pavol",
+            "Mereďa, Pavol, ml., 1975-$$QMereďa, Pavol",
+            "Mičieta, Karol, 1952-$$QMičieta, Karol",
+            "Michalková, Eleonóra, 1953-$$QMichalková, Eleonóra",
+            "Miháliková, Tatiana$$QMiháliková, Tatiana",
+            "Mráz, Patrik, 1971-$$QMráz, Patrik",
+            "Pečinka, Aleš$$QPečinka, Aleš",
+            "Peniašteková, Magdaléna, 1949-$$QPeniašteková, Magdaléna",
+            "Perný, Marián$$QPerný, Marián",
+            "Prančl, Jan$$QPrančl, Jan",
+            "Řepka, Radomír, 1957-$$QŘepka, Radomír",
+            "Skokanová, Katarína$$QSkokanová, Katarína",
+            "Slovák, Marek, 1977-$$QSlovák, Marek",
+            "Somogyi, Jozef$$QSomogyi, Jozef",
+            "Suda, Jan, 1974-2017$$QSuda, Jan",
+            "Šibík, Jozef$$QŠibík, Jozef",
+            "Šída, Ota$$QŠída, Ota",
+            "Šípošová, Helena, 1950-$$QŠípošová, Helena",
+            "Šmarda, Petr$$QŠmarda, Petr",
+            "Španiel, Stanislav, 1982-$$QŠpaniel, Stanislav",
+            "Štech, Milan, 1968-$$QŠtech, Milan",
+            "Štěpánek, Jan, 1955-$$QŠtěpánek, Jan",
+            "Štěpánková, Jitka$$QŠtěpánková, Jitka",
+            "Štrba, Peter$$QŠtrba, Peter",
+            "Těšitel, Jakub, 1983-$$QTěšitel, Jakub",
+            "Trávníček, Bohumil, 1963-$$QTrávníček, Bohumil",
+            "Turis, Peter, 1963-$$QTuris, Peter",
+            "Turisová, Ingrid$$QTurisová, Ingrid",
+            "Ťavoda, Ondrej, 1954-$$QŤavoda, Ondrej",
+            "Uhrin, Stanislav$$QUhrin, Stanislav",
+            "Valachovič, Milan, 1956-$$QValachovič, Milan",
+            "Vašut, Radim J., 1976-$$QVašut, Radim J.",
+            "Velebil, Jiří, 1983-$$QVelebil, Jiří",
+            "Větvička, Václav, 1938-2026$$QVětvička, Václav",
+            "Vlčko, Jaroslav, 1964-$$QVlčko, Jaroslav",
+            "Zaliberová, Mária$$QZaliberová, Mária",
+            "Zázvorka, Jiří$$QZázvorka, Jiří",
+            "Žíla, Vojtěch, 1942-2022$$QŽíla, Vojtěch",
+            "Academia (nakladatelství : Česko)$$QAcademia (nakladatelství : Česko)",
+            "Slovenská akadémia vied. Botanický ústav$$QSlovenská akadémia vied. Botanický ústav",
+            "VEDA, vydavateľstvo SAV$$QVEDA, vydavateľstvo SAV"
+          ],
+          "genre": [
+            "klíče",
+            "keys"
+          ],
+          "place": [
+            "Bratislava : Praha :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "cévnaté rostliny",
+            "Botanika systematická",
+            "vascular plants",
+            "Slovensko",
+            "Slovakia"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096014809904"
+          ],
+          "recordid": [
+            "alma993096014809904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384509909901"
+          ],
+          "sourcesystem": [
+            "420CARDS_NETWORK"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2917572"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "jn19990009492"
+          ],
+          "originatingSystemIDSubject": [
+            "ge128580"
+          ],
+          "originatingSystemIDContributor": [
+            "xx0100190",
+            "mzk2007408247",
+            "mzk20251251097",
+            "mzk2014801640",
+            "xx0115964",
+            "ola2002158077",
+            "mzk2005279524",
+            "xx0214160",
+            "ola2003186234",
+            "ola2003186235",
+            "mzk2007423919",
+            "ola2003182159",
+            "ko2002101950",
+            "mzk2017944606",
+            "ola2003204789",
+            "ola20191050427",
+            "mzk2017944602",
+            "mzk2007382166",
+            "ola20191050308",
+            "mzk2012705467",
+            "xx0097006",
+            "xx0104463",
+            "xx0104461",
+            "ola2002158073",
+            "xx0170194",
+            "jcu2011661038",
+            "js20050919004",
+            "mzk2008443087",
+            "mzk2005269700",
+            "mzk20251251083",
+            "mzk2017944599",
+            "jcu20221143349",
+            "xx0004205",
+            "jo20221164697",
+            "xx0004204",
+            "ola2003198086",
+            "mzk2017944596",
+            "js20050502004",
+            "ko2017946529",
+            "xx0018252",
+            "kn20010711404",
+            "xx0011730",
+            "ola2015879757",
+            "mzk2009496066",
+            "jn20000601548",
+            "xx0013076",
+            "uzp2007365837",
+            "mzk2005290108",
+            "xx0238238",
+            "xx0004322",
+            "mzk2017944623",
+            "xx0011728",
+            "xx0013702",
+            "av2017954353",
+            "xx0064521",
+            "jn99240001407",
+            "ola2003204796",
+            "mzk2017944738",
+            "jx20100225013",
+            "mzk2008442851",
+            "mzk2017944735"
+          ],
+          "aulast": [
+            "Baranec"
+          ],
+          "aufirst": [
+            "Tibor"
+          ],
+          "auinit": [
+            "T"
+          ],
+          "au": [
+            "Baranec, Tibor"
+          ],
+          "addau": [
+            "Benčať, František",
+            "Bernátová, Dana",
+            "Bureš, Petr",
+            "Dančák, Martin",
+            "Danihelka, Jiří",
+            "Ekrt, Libor",
+            "Eliáš, Pavol",
+            "Feráková, Viera",
+            "Filippov, Petr",
+            "Goliašová, Kornélia",
+            "Grulich, Vít",
+            "Havlíček, Petr",
+            "Hodálová, Iva",
+            "Hrčka, Daniel",
+            "Hrouda, Lubomír",
+            "Hroudová, Zdenka",
+            "Chrtek, Jindřich",
+            "Jehlík, Vladimír",
+            "Kaplan, Zdeněk",
+            "Király, Gergely",
+            "Kirschner, Jan",
+            "Kliment, Ján",
+            "Kmeťová, Eva",
+            "Kobrlová, Lucie",
+            "Kochjarová, Judita",
+            "Kolník, Martin",
+            "Koutecký, Petr",
+            "Kubát, Karel",
+            "Kučera, Jaromír",
+            "Kučera, Peter",
+            "Lepší, Martin",
+            "Lepší, Petr",
+            "Letz, Dominik Roman",
+            "Marhold, Karol",
+            "Mártonfi, Pavol",
+            "Mereďa, Pavol",
+            "Mičieta, Karol",
+            "Michalková, Eleonóra",
+            "Miháliková, Tatiana",
+            "Mráz, Patrik",
+            "Pečinka, Aleš",
+            "Peniašteková, Magdaléna",
+            "Perný, Marián",
+            "Prančl, Jan",
+            "Řepka, Radomír",
+            "Skokanová, Katarína",
+            "Slovák, Marek",
+            "Somogyi, Jozef",
+            "Suda, Jan",
+            "Šibík, Jozef",
+            "Šída, Ota",
+            "Šípošová, Helena",
+            "Šmarda, Petr",
+            "Španiel, Stanislav",
+            "Štech, Milan",
+            "Štěpánek, Jan",
+            "Štěpánková, Jitka",
+            "Štrba, Peter",
+            "Těšitel, Jakub",
+            "Trávníček, Bohumil",
+            "Turis, Peter",
+            "Turisová, Ingrid",
+            "Ťavoda, Ondrej",
+            "Uhrin, Stanislav",
+            "Valachovič, Milan",
+            "Vašut, Radim J.",
+            "Velebil, Jiří",
+            "Větvička, Václav",
+            "Vlčko, Jaroslav",
+            "Zaliberová, Mária",
+            "Zázvorka, Jiří",
+            "Žíla, Vojtěch",
+            "Academia (nakladatelství : Česko)",
+            "Slovenská akadémia vied. Botanický ústav",
+            "VEDA, vydavateľstvo SAV"
+          ],
+          "creatorfull": [
+            "$$NBaranec, Tibor$$LBaranec$$FTibor$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NBenčať, František$$LBenčať$$FFrantišek$$Rcontributor",
+            "$$NBernátová, Dana$$Rcontributor",
+            "$$NBureš, Petr$$Rcontributor",
+            "$$NDančák, Martin$$Rcontributor",
+            "$$NDanihelka, Jiří$$Rcontributor",
+            "$$NEkrt, Libor$$Rcontributor",
+            "$$NEliáš, Pavol$$Rcontributor",
+            "$$NFeráková, Viera$$Rcontributor",
+            "$$NFilippov, Petr$$Rcontributor",
+            "$$NGoliašová, Kornélia$$Rcontributor",
+            "$$NGrulich, Vít$$Rcontributor",
+            "$$NHavlíček, Petr$$Rcontributor",
+            "$$NHodálová, Iva$$Rcontributor",
+            "$$NHrčka, Daniel$$Rcontributor",
+            "$$NHrouda, Lubomír$$Rcontributor",
+            "$$NHroudová, Zdenka$$Rcontributor",
+            "$$NChrtek, Jindřich$$Rcontributor",
+            "$$NJehlík, Vladimír$$Rcontributor",
+            "$$NKaplan, Zdeněk$$Rcontributor",
+            "$$NKirály, Gergely$$Rcontributor",
+            "$$NKirschner, Jan$$Rcontributor",
+            "$$NKliment, Ján$$Rcontributor",
+            "$$NKmeťová, Eva$$Rcontributor",
+            "$$NKobrlová, Lucie$$Rcontributor",
+            "$$NKochjarová, Judita$$Rcontributor",
+            "$$NKolník, Martin$$Rcontributor",
+            "$$NKoutecký, Petr$$Rcontributor",
+            "$$NKubát, Karel$$Rcontributor",
+            "$$NKučera, Jaromír$$Rcontributor",
+            "$$NKučera, Peter$$Rcontributor",
+            "$$NLepší, Martin$$Rcontributor",
+            "$$NLepší, Petr$$Rcontributor",
+            "$$NLetz, Dominik Roman$$Rcontributor",
+            "$$NMarhold, Karol$$Rcontributor",
+            "$$NMártonfi, Pavol$$Rcontributor",
+            "$$NMereďa, Pavol$$Rcontributor",
+            "$$NMičieta, Karol$$Rcontributor",
+            "$$NMichalková, Eleonóra$$Rcontributor",
+            "$$NMiháliková, Tatiana$$Rcontributor",
+            "$$NMráz, Patrik$$Rcontributor",
+            "$$NPečinka, Aleš$$Rcontributor",
+            "$$NPeniašteková, Magdaléna$$Rcontributor",
+            "$$NPerný, Marián$$Rcontributor",
+            "$$NPrančl, Jan$$Rcontributor",
+            "$$NŘepka, Radomír$$Rcontributor",
+            "$$NSkokanová, Katarína$$Rcontributor",
+            "$$NSlovák, Marek$$Rcontributor",
+            "$$NSomogyi, Jozef$$Rcontributor",
+            "$$NSuda, Jan$$Rcontributor",
+            "$$NŠibík, Jozef$$Rcontributor",
+            "$$NŠída, Ota$$Rcontributor",
+            "$$NŠípošová, Helena$$Rcontributor",
+            "$$NŠmarda, Petr$$Rcontributor",
+            "$$NŠpaniel, Stanislav$$Rcontributor",
+            "$$NŠtech, Milan$$Rcontributor",
+            "$$NŠtěpánek, Jan$$Rcontributor",
+            "$$NŠtěpánková, Jitka$$Rcontributor",
+            "$$NŠtrba, Peter$$Rcontributor",
+            "$$NTěšitel, Jakub$$Rcontributor",
+            "$$NTrávníček, Bohumil$$Rcontributor",
+            "$$NTuris, Peter$$Rcontributor",
+            "$$NTurisová, Ingrid$$Rcontributor",
+            "$$NŤavoda, Ondrej$$Rcontributor",
+            "$$NUhrin, Stanislav$$Rcontributor",
+            "$$NValachovič, Milan$$Rcontributor",
+            "$$NVašut, Radim J.$$Rcontributor",
+            "$$NVelebil, Jiří$$Rcontributor",
+            "$$NVětvička, Václav$$Rcontributor",
+            "$$NVlčko, Jaroslav$$Rcontributor",
+            "$$NZaliberová, Mária$$Rcontributor",
+            "$$NZázvorka, Jiří$$Rcontributor",
+            "$$NŽíla, Vojtěch$$Rcontributor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-224-2130-0",
+            "978-80-200-3745-9"
+          ],
+          "notes": [
+            "Obsahuje bibliografie, bibliografické odkazy a rejstříky"
+          ],
+          "cop": [
+            "Bratislava"
+          ],
+          "pub": [
+            "VEDA, vydavateľstvo Slovenskej akadémie vied"
+          ],
+          "oclcid": [
+            "(cz prskc)003061337",
+            "(cz-prcard)003061337"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Malá flóra Slovenska : kľúč na určovanie cievnatých rastlín"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Malá flóra Slovenska : kľúč na určovanie cievnatých rastlín /"
+          ],
+          "author": [
+            "Baranec, Tibor, 1952-"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "AK",
+          "availabilityStatus": "unavailable",
+          "subLocation": "AK (volný výběr)",
+          "subLocationCode": "AKVV",
+          "mainLocation": "Academic Library of the University of South Bohemia",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096014809904",
+          "holdId": "2282510640009904",
+          "holKey": "HoldingResultKey [mid=2282510640009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "AK",
+            "availabilityStatus": "unavailable",
+            "subLocation": "AK (volný výběr)",
+            "subLocationCode": "AKVV",
+            "mainLocation": "Academic Library of the University of South Bohemia",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096014809904",
+            "holdId": "2282510640009904",
+            "holKey": "HoldingResultKey [mid=2282510640009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "unavailable"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096014809904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788022421300,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-224-2130-0%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "'437.6",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
       "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096115009904",
       "pnx": {
         "display": {
@@ -2114,7 +2697,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -2210,7 +2793,7 @@
           "isValidUser": true,
           "organization": "420CARDS_JCU",
           "libraryCode": "TF",
-          "availabilityStatus": "available",
+          "availabilityStatus": "unavailable",
           "subLocation": "studovna",
           "subLocationCode": "LC99",
           "mainLocation": "the Faculty of Theology J. P. Ondok Library",
@@ -2241,7 +2824,7 @@
             "isValidUser": true,
             "organization": "420CARDS_JCU",
             "libraryCode": "TF",
-            "availabilityStatus": "available",
+            "availabilityStatus": "unavailable",
             "subLocation": "studovna",
             "subLocationCode": "LC99",
             "mainLocation": "the Faculty of Theology J. P. Ondok Library",
@@ -2279,7 +2862,7 @@
           "ovp"
         ],
         "availability": [
-          "available_in_library"
+          "unavailable"
         ],
         "availabilityLinks": [
           "detailsgetit1"
@@ -2442,7 +3025,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -2752,7 +3335,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -3057,7 +3640,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -3368,7 +3951,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -3689,7 +4272,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -3996,7 +4579,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -4266,6 +4849,9 @@
           "genre": [
             "studie"
           ],
+          "relation": [
+            "$$Cform$$VPuer aeternus.$$Z993092092409904$$I"
+          ],
           "unititle": [
             "Problem of the puer aeternus. Česky"
           ],
@@ -4309,7 +4895,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -4629,7 +5215,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -4942,7 +5528,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -5248,7 +5834,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -5569,7 +6155,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -5888,7 +6474,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -6207,7 +6793,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -6524,7 +7110,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -6768,6 +7354,310 @@
     {
       "context": "L",
       "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096113209904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "The Studia Philonica Annual : Studies in Hellenistic Judaism. Volume XXXVIII, 2026"
+          ],
+          "format": [
+            "286 stran ; 24 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-1-62837-930-3"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "publisher": [
+            "Atlanta, Georgia : SBL Press"
+          ],
+          "mms": [
+            "993096113209904"
+          ],
+          "contributor": [
+            "Runia, David T., 1951-$$QRunia, David T.",
+            "Sterling, Gregory E.$$QSterling, Gregory E."
+          ],
+          "series": [
+            "Studia Philonica Annual. Studies in Hellenistic Judaism, 1052-4533 ; 38$$QStudia Philonica Annual. Studies in Hellenistic Judaism",
+            "Studia Philonica Annual. Studies in Hellenistic Judaism (SBL Press)$$QStudia Philonica Annual. Studies in Hellenistic Judaism (SBL Press)"
+          ],
+          "genre": [
+            "sborníky",
+            "studie"
+          ],
+          "place": [
+            "Atlanta, Georgia :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "Filón z Alexandreie, asi 20 př. Kr.-asi 50 po Kr",
+            "exegeze",
+            "židovství",
+            "bibliografie",
+            "řecká filozofie",
+            "helénismus"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096113209904"
+          ],
+          "recordid": [
+            "alma993096113209904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384399109901"
+          ],
+          "sourcesystem": [
+            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2917572"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDSubject": [
+            "jn20000720071"
+          ],
+          "originatingSystemIDContributor": [
+            "xx0272997"
+          ],
+          "aulast": [
+            "Runia",
+            "Sterling"
+          ],
+          "aufirst": [
+            "David T.",
+            "Gregory E."
+          ],
+          "auinit": [
+            "D",
+            "G"
+          ],
+          "addau": [
+            "Runia, David T.",
+            "Sterling, Gregory E."
+          ],
+          "contributorfull": [
+            "$$NRunia, David T.$$LRunia$$FDavid T.$$Rcontributor",
+            "$$NSterling, Gregory E.$$Rcontributor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-1-62837-930-3"
+          ],
+          "notes": [
+            "Obsahuje bibliografické odkazy"
+          ],
+          "cop": [
+            "Atlanta, Georgia"
+          ],
+          "pub": [
+            "SBL Press"
+          ],
+          "oclcid": [
+            "(cz prskc)990024485390106986"
+          ],
+          "seriestitle": [
+            "Studia Philonica Annual. Studies in Hellenistic Judaism, 38"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "The Studia Philonica Annual : Studies in Hellenistic Judaism. Volume XXXVIII, 2026"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Studia Philonica Annual : Studies in Hellenistic Judaism. Volume XXXVIII, 2026/"
+          ],
+          "author": [
+            "Runia, David T., 1951-"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "sklad",
+          "subLocationCode": "LC98",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096113209904",
+          "holdId": "2282520020009904",
+          "holKey": "HoldingResultKey [mid=2282520020009904, libraryId=112771470009904, locationCode=LC98, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "sklad",
+            "subLocationCode": "LC98",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096113209904",
+            "holdId": "2282520020009904",
+            "holKey": "HoldingResultKey [mid=2282520020009904, libraryId=112771470009904, locationCode=LC98, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096113209904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781628379303,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-1-62837-930-3%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "013",
+          "callNumberBrowseField": "MRF"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
       "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993092315009904",
       "pnx": {
         "display": {
@@ -6852,7 +7742,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -7173,7 +8063,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2923"
+            "1.2917572"
           ],
           "isDedup": false
         },
@@ -7402,672 +8292,23 @@
           "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
         }
       }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993092314809904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "cze"
-          ],
-          "title": [
-            "Na rozhraní : deset let poté. II, Nový věk nejistoty"
-          ],
-          "format": [
-            "640 stran : ilustrace"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-80-909945-1-5"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "publisher": [
-            "Praha : Shelfie Publishers s.r.o."
-          ],
-          "description": [
-            "Moderní společnost čelí celé řadě společenských, technologických, klimatických i politických výzev. Knižní pohled českých osobností na současný svět i jeho interpretaci. Svět je propojenější než kdykoli dříve a jednotlivé krize se stále častěji slévají v jednu. Zároveň svět čelí celé řadě výzev: umělé inteligenci proměňující společnost, lokálním asymetrickým válkám, které mají tendenci se vzájemně propojovat, krizi legitimity, identity a leadershipu elit, nedostatku zdrojů, úpadku demokracie, klimatickým změnám i epidemiím. Cílem autorů je prostřednictvím detailní analýzy jednotlivých problémů poskytnout ucelený obraz dnešního světa a naznačit možná řešení. Nakladatelská anotace. Kráceno."
-          ],
-          "mms": [
-            "993092314809904"
-          ],
-          "contributor": [
-            "Bárta, Miroslav, 1969-$$QBárta, Miroslav",
-            "Kovář, Martin, 1965-$$QKovář, Martin",
-            "Shelfie Publishers (firma)$$QShelfie Publishers (firma)"
-          ],
-          "addtitle": [
-            "Nový věk nejistoty"
-          ],
-          "genre": [
-            "sborníky",
-            "kolektivní monografie",
-            "collective monographs"
-          ],
-          "place": [
-            "Praha] :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "21. století",
-            "21st century",
-            "civilizace",
-            "globální problémy",
-            "globální změny",
-            "velmoci",
-            "krize (společnost)",
-            "vliv médií",
-            "technologický determinismus",
-            "civilization",
-            "global problems",
-            "global changes",
-            "great powers",
-            "social crisis",
-            "media influence",
-            "technological determinism"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993092314809904"
-          ],
-          "recordid": [
-            "alma993092314809904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911383711309901"
-          ],
-          "sourcesystem": [
-            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2923"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDContributor": [
-            "jn20000401454",
-            "hka20261301428",
-            "ola2002146301"
-          ],
-          "aulast": [
-            "Bárta",
-            "Kovář"
-          ],
-          "aufirst": [
-            "Miroslav",
-            "Martin"
-          ],
-          "auinit": [
-            "M"
-          ],
-          "addau": [
-            "Bárta, Miroslav",
-            "Kovář, Martin",
-            "Shelfie Publishers (firma)"
-          ],
-          "contributorfull": [
-            "$$NBárta, Miroslav$$LBárta$$FMiroslav$$Rcontributor",
-            "$$NKovář, Martin$$Rcontributor"
-          ],
-          "addtitle": [
-            "Nový věk nejistoty"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-80-909945-1-5"
-          ],
-          "notes": [
-            "Obsahuje bibliografie a bibliografické odkazy"
-          ],
-          "abstract": [
-            "Moderní společnost čelí celé řadě společenských, technologických, klimatických i politických výzev. Knižní pohled českých osobností na současný svět i jeho interpretaci. Svět je propojenější než kdykoli dříve a jednotlivé krize se stále častěji slévají v jednu. Zároveň svět čelí celé řadě výzev: umělé inteligenci proměňující společnost, lokálním asymetrickým válkám, které mají tendenci se vzájemně propojovat, krizi legitimity, identity a leadershipu elit, nedostatku zdrojů, úpadku demokracie, klimatickým změnám i epidemiím. Cílem autorů je prostřednictvím detailní analýzy jednotlivých problémů poskytnout ucelený obraz dnešního světa a naznačit možná řešení. Nakladatelská anotace. Kráceno."
-          ],
-          "cop": [
-            "Praha"
-          ],
-          "pub": [
-            "Shelfie Publishers s.r.o."
-          ],
-          "oclcid": [
-            "(cz prskc)000735359"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Na rozhraní : deset let poté. II, Nový věk nejistoty"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Na rozhraní : deset let poté. II, Nový věk nejistoty /"
-          ],
-          "author": [
-            "Bárta, Miroslav, 1969-"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "TF",
-          "availabilityStatus": "available",
-          "subLocation": "studovna",
-          "subLocationCode": "LC99",
-          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993092314809904",
-          "holdId": "2281150660009904",
-          "holKey": "HoldingResultKey [mid=2281150660009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "TF",
-            "availabilityStatus": "available",
-            "subLocation": "studovna",
-            "subLocationCode": "LC99",
-            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993092314809904",
-            "holdId": "2281150660009904",
-            "holKey": "HoldingResultKey [mid=2281150660009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993092314809904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788090994515,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-909945-1-5%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "316.774%316.776.33",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993092314609904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "cze"
-          ],
-          "title": [
-            "Sám sebou"
-          ],
-          "format": [
-            "371 stran : ilustrace ; 20 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-80-87850-55-8;$$COCLC$$V(OCoLC)1594458437"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Seth, Anil K., 1972-$$QSeth, Anil K."
-          ],
-          "publisher": [
-            "Brno : Sphera"
-          ],
-          "description": [
-            "Po více než dvaceti letech výzkumu předkládá světoznámý neurovědec novou teorii lidského vědomí. Pojednání o tom, jak naše mysl zachycuje svět a jak se díky tomu stáváme tím, kým jsme."
-          ],
-          "mms": [
-            "993092314609904"
-          ],
-          "contributor": [
-            "Pecháček, Pavel, 1988-$$QPecháček, Pavel",
-            "Nakladatelství SPHERA$$QNakladatelství SPHERA"
-          ],
-          "edition": [
-            "Vydání první"
-          ],
-          "series": [
-            "Sapiens$$QSapiens"
-          ],
-          "genre": [
-            "populárně-naučné publikace",
-            "popular works"
-          ],
-          "unititle": [
-            "Being you. Česky"
-          ],
-          "includes": [
-            "Seth, Anil K., 1972- Being you. Česky$$QSeth, Anil K., 1972- Being you. Česky"
-          ],
-          "place": [
-            "Brno :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "mozek",
-            "vědomí",
-            "sebeuvědomování",
-            "neurovědy",
-            "brain",
-            "consciousness",
-            "self-awareness",
-            "neurosciences"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993092314609904"
-          ],
-          "recordid": [
-            "alma993092314609904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911383709509901"
-          ],
-          "sourcesystem": [
-            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2923"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDAuthor": [
-            "ntk20191021594"
-          ],
-          "originatingSystemIDContributor": [
-            "olak20261295302",
-            "hka2015857601"
-          ],
-          "aulast": [
-            "Seth"
-          ],
-          "aufirst": [
-            "Anil K."
-          ],
-          "auinit": [
-            "A"
-          ],
-          "au": [
-            "Seth, Anil K."
-          ],
-          "addau": [
-            "Pecháček, Pavel",
-            "Nakladatelství SPHERA"
-          ],
-          "creatorfull": [
-            "$$NSeth, Anil K.$$LSeth$$FAnil K.$$Rauthor"
-          ],
-          "contributorfull": [
-            "$$NPecháček, Pavel$$LPecháček$$FPavel$$Rcontributor"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-80-87850-55-8"
-          ],
-          "notes": [
-            "Obsahuje bibliografii, bibliografické odkazy a rejstřík"
-          ],
-          "abstract": [
-            "Po více než dvaceti letech výzkumu předkládá světoznámý neurovědec novou teorii lidského vědomí. Pojednání o tom, jak naše mysl zachycuje svět a jak se díky tomu stáváme tím, kým jsme."
-          ],
-          "cop": [
-            "Brno"
-          ],
-          "pub": [
-            "Sphera"
-          ],
-          "oclcid": [
-            "(ocolc)1594458437"
-          ],
-          "edition": [
-            "Vydání první"
-          ],
-          "seriestitle": [
-            "Sapiens"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Sám sebou"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Sám sebou /"
-          ],
-          "author": [
-            "Seth, Anil K., 1972-"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "TF",
-          "availabilityStatus": "available",
-          "subLocation": "studovna",
-          "subLocationCode": "LC99",
-          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993092314609904",
-          "holdId": "2281150580009904",
-          "holKey": "HoldingResultKey [mid=2281150580009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "TF",
-            "availabilityStatus": "available",
-            "subLocation": "studovna",
-            "subLocationCode": "LC99",
-            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993092314609904",
-            "holdId": "2281150580009904",
-            "holKey": "HoldingResultKey [mid=2281150580009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993092314609904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788087850558,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-87850-55-8%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "611.8\"612.8\"616.8",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
     }
   ],
   "timelog": {
-    "BUILD_RESULTS_RETRIVE_FROM_DB": "1123",
-    "CALL_SOLR_GET_IDS_LIST": "1099",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "752",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "157",
-    "RETRIVE_FROM_DB_COURSE_INFO": "38",
-    "RETRIVE_FROM_DB_RECORDS": "453",
-    "RETRIVE_FROM_DB_RELATIONS": "454",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "642",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "110",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1772",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "4758",
-    "BUILD_BLEND_AND_CACHE_RESULTS": 0,
-    "BUILD_COMBINED_RESULTS_MAP": 6361,
-    "COMBINED_SEARCH_TIME": 6472,
+    "BUILD_RESULTS_RETRIVE_FROM_DB": "963",
+    "CALL_SOLR_GET_IDS_LIST": "210",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "986",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "240",
+    "RETRIVE_FROM_DB_COURSE_INFO": "41",
+    "RETRIVE_FROM_DB_RECORDS": "573",
+    "RETRIVE_FROM_DB_RELATIONS": "30",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "888",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "98",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1656",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "3825",
+    "BUILD_BLEND_AND_CACHE_RESULTS": 1,
+    "BUILD_COMBINED_RESULTS_MAP": 5456,
+    "COMBINED_SEARCH_TIME": 5519,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8081,7 +8322,7 @@
         },
         {
           "value": "eng",
-          "count": "41876"
+          "count": "41880"
         },
         {
           "value": "ger",
@@ -8089,7 +8330,7 @@
         },
         {
           "value": "slo",
-          "count": "6036"
+          "count": "6037"
         },
         {
           "value": "rus",
@@ -8117,7 +8358,7 @@
         },
         {
           "value": "grc",
-          "count": "319"
+          "count": "320"
         },
         {
           "value": "hun",
@@ -8166,7 +8407,7 @@
         },
         {
           "value": "2026",
-          "count": "222"
+          "count": "224"
         }
       ]
     },
@@ -8175,7 +8416,7 @@
       "values": [
         {
           "value": "books",
-          "count": "185075"
+          "count": "185077"
         }
       ]
     },
@@ -8192,7 +8433,7 @@
         },
         {
           "value": "Česko",
-          "count": "3854"
+          "count": "3855"
         },
         {
           "value": "20. století",
@@ -8252,7 +8493,7 @@
         },
         {
           "value": "entomologie",
-          "count": "1742"
+          "count": "1741"
         },
         {
           "value": "Životní prostředí a jeho ochrana",
@@ -8269,15 +8510,15 @@
       "values": [
         {
           "value": "90 days back",
-          "count": "157"
+          "count": "160"
         },
         {
           "value": "30 days back",
-          "count": "43"
+          "count": "46"
         },
         {
           "value": "07 days back",
-          "count": "24"
+          "count": "25"
         }
       ]
     },
@@ -8290,7 +8531,7 @@
         },
         {
           "value": "9904–112771470009904",
-          "count": "37844"
+          "count": "37846"
         }
       ]
     },
@@ -8299,7 +8540,7 @@
       "values": [
         {
           "value": "9904–112771190009904–akvv",
-          "count": "95134"
+          "count": "95136"
         },
         {
           "value": "9904–112771190009904–akskl",
@@ -8311,7 +8552,7 @@
         },
         {
           "value": "9904–112771470009904–lc98",
-          "count": "13192"
+          "count": "13194"
         },
         {
           "value": "9904–112771190009904–frov",
@@ -8331,7 +8572,7 @@
         },
         {
           "value": "9904–112771190009904–avcr",
-          "count": "5268"
+          "count": "5264"
         },
         {
           "value": "9904–112771190009904–daad",
@@ -8384,7 +8625,7 @@
       "values": [
         {
           "value": "available_p",
-          "count": "185075"
+          "count": "185077"
         },
         {
           "value": "open_access",
@@ -8401,7 +8642,7 @@
       "values": [
         {
           "value": "9904",
-          "count": "185075"
+          "count": "185077"
         },
         {
           "value": "9905",
