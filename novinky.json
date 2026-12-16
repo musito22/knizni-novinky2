@@ -1,8 +1,8 @@
 {
   "info": {
-    "totalResultsLocal": 185075,
+    "totalResultsLocal": 185076,
     "totalResultsPC": -1,
-    "total": 185075,
+    "total": 185076,
     "first": 1,
     "last": 25
   },
@@ -90,7 +90,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -425,7 +425,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -720,7 +720,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -1031,7 +1031,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -1350,7 +1350,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -1758,7 +1758,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -2097,7 +2097,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -2416,7 +2416,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -2738,7 +2738,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -3046,7 +3046,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -3376,7 +3376,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -3646,6 +3646,317 @@
     {
       "context": "L",
       "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096214409904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "cze"
+          ],
+          "title": [
+            "Praktické vedení v sociálních službách : pro osoby s intelektovým postižením a PAS"
+          ],
+          "format": [
+            "286 stran ; 21 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-80-262-2465-5"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Osgood, Tony$$QOsgood, Tony"
+          ],
+          "publisher": [
+            "Praha : Portál"
+          ],
+          "mms": [
+            "993096214409904"
+          ],
+          "contributor": [
+            "Diestlerová, Petra, 1972-$$QDiestlerová, Petra",
+            "Portál (nakladatelství)$$QPortál (nakladatelství)"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "genre": [
+            "příručky"
+          ],
+          "unititle": [
+            "Practice leadership in challenging behavior services for autism and intellectual disabilities. Česky"
+          ],
+          "includes": [
+            "Osgood, Tony Practice leadership in challenging behavior services for autism and intellectual disabilities. Česky$$QOsgood, Tony Practice leadership in challenging behavior services for autism and intellectual disabilities. Česky"
+          ],
+          "place": [
+            "Praha :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "osoby s mentálním postižením",
+            "osoby s autismem",
+            "sociální služby",
+            "vedoucí pracovníci",
+            "vůdcovství",
+            "náročné chování"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "993096214409904"
+          ],
+          "recordid": [
+            "alma993096214409904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "9911384810509901"
+          ],
+          "sourcesystem": [
+            "420CARDS_NETWORK"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.290252"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "originatingSystemIDAuthor": [
+            "xx0311638"
+          ],
+          "originatingSystemIDContributor": [
+            "jn20001103809",
+            "ko2003199531"
+          ],
+          "aulast": [
+            "Osgood"
+          ],
+          "aufirst": [
+            "Tony"
+          ],
+          "auinit": [
+            "T"
+          ],
+          "au": [
+            "Osgood, Tony"
+          ],
+          "addau": [
+            "Diestlerová, Petra",
+            "Portál (nakladatelství)"
+          ],
+          "creatorfull": [
+            "$$NOsgood, Tony$$LOsgood$$FTony$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NDiestlerová, Petra$$LDiestlerová$$FPetra$$Rcontributor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-80-262-2465-5"
+          ],
+          "notes": [
+            "Obsahuje bibliografii"
+          ],
+          "cop": [
+            "Praha"
+          ],
+          "pub": [
+            "Portál"
+          ],
+          "edition": [
+            "Vydání první"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Praktické vedení v sociálních službách : pro osoby s intelektovým postižením a PAS"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Praktické vedení v sociálních službách : pro osoby s intelektovým postižením a PAS /"
+          ],
+          "author": [
+            "Osgood, Tony"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "TF",
+          "availabilityStatus": "available",
+          "subLocation": "studovna",
+          "subLocationCode": "LC99",
+          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "993096214409904",
+          "holdId": "2282540480009904",
+          "holKey": "HoldingResultKey [mid=2282540480009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "TF",
+            "availabilityStatus": "available",
+            "subLocation": "studovna",
+            "subLocationCode": "LC99",
+            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "993096214409904",
+            "holdId": "2282540480009904",
+            "holKey": "HoldingResultKey [mid=2282540480009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "993096214409904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788026224655,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-262-2465-5%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "'035",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
       "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096015009904",
       "pnx": {
         "display": {
@@ -3726,7 +4037,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -4096,7 +4407,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -4623,7 +4934,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -4951,7 +5262,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -5261,7 +5572,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -5566,7 +5877,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -5877,7 +6188,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -6198,7 +6509,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -6505,7 +6816,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -6821,7 +7132,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -7141,7 +7452,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -7454,7 +7765,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -7760,7 +8071,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2906424"
+            "1.290252"
           ],
           "isDedup": false
         },
@@ -7988,349 +8299,23 @@
           "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
         }
       }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/993096113809904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "cze;lat"
-          ],
-          "title": [
-            "O svatých místech"
-          ],
-          "format": [
-            "185 stran : ilustrace, faksimile ; 21 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-80-246-6000-4"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Adamnan, svatý, asi 625-704$$QAdamnan"
-          ],
-          "publisher": [
-            "Praha : Univerzita Karlova v Praze, Nakladatelství Karolinum"
-          ],
-          "mms": [
-            "993096113809904"
-          ],
-          "contributor": [
-            "Falátková, Michaela, 1988-$$QFalátková, Michaela",
-            "Nakladatelství Karolinum$$QNakladatelství Karolinum"
-          ],
-          "edition": [
-            "První vydání"
-          ],
-          "genre": [
-            "pojednání",
-            "komentovaná vydání"
-          ],
-          "unititle": [
-            "Locis sanctis. Česky"
-          ],
-          "includes": [
-            "Adamnan, svatý, asi 625-704 Locis sanctis. Česky$$QAdamnan, svatý, asi 625-704 Locis sanctis. Česky"
-          ],
-          "place": [
-            "Praha :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "Adamnan, svatý, asi 625-704",
-            "Arkulf, biskup, činný 7. století",
-            "7. století",
-            "opati -- Irsko -- 7. století",
-            "křesťanští světci -- Irsko -- 7. století",
-            "biskupové -- Francie -- 7. století",
-            "cesty a pobyt -- Izrael -- 7. století",
-            "posvátná místa -- Izrael",
-            "poutní místa -- Izrael",
-            "latinské rukopisy -- Irsko -- 7. století",
-            "geografie náboženství",
-            "Palestina"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "993096113809904"
-          ],
-          "recordid": [
-            "alma993096113809904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "9911384401109901"
-          ],
-          "sourcesystem": [
-            "CPK - Souborný katalog ČR / Union Catalogue of the Czech Republic"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2906424"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDAuthor": [
-            "osd2015861801"
-          ],
-          "originatingSystemIDSubject": [
-            "kup19980000002551",
-            "osd2015861801",
-            "ge130360"
-          ],
-          "originatingSystemIDContributor": [
-            "xx0350846",
-            "ko2003164638"
-          ],
-          "aulast": [
-            "Falátková"
-          ],
-          "aufirst": [
-            "Michaela"
-          ],
-          "auinit": [
-            "M"
-          ],
-          "au": [
-            "Adamnan"
-          ],
-          "addau": [
-            "Falátková, Michaela",
-            "Nakladatelství Karolinum"
-          ],
-          "creatorfull": [
-            "$$NAdamnan$$Rauthor"
-          ],
-          "contributorfull": [
-            "$$NFalátková, Michaela$$LFalátková$$FMichaela$$Rcontributor"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-80-246-6000-4"
-          ],
-          "notes": [
-            "Obsahuje bibliografické odkazy, bibliografii a rejstřík"
-          ],
-          "cop": [
-            "Praha"
-          ],
-          "pub": [
-            "Univerzita Karlova v Praze, Nakladatelství Karolinum"
-          ],
-          "oclcid": [
-            "(cz prskc)1728317"
-          ],
-          "edition": [
-            "První vydání"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "O svatých místech"
-          ]
-        },
-        "sort": {
-          "title": [
-            "O svatých místech /"
-          ],
-          "author": [
-            "Adamnan, svatý, asi 625-704"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "TF",
-          "availabilityStatus": "available",
-          "subLocation": "studovna",
-          "subLocationCode": "LC99",
-          "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "993096113809904",
-          "holdId": "2282520260009904",
-          "holKey": "HoldingResultKey [mid=2282520260009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "TF",
-            "availabilityStatus": "available",
-            "subLocation": "studovna",
-            "subLocationCode": "LC99",
-            "mainLocation": "the Faculty of Theology J. P. Ondok Library",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "993096113809904",
-            "holdId": "2282520260009904",
-            "holKey": "HoldingResultKey [mid=2282520260009904, libraryId=112771470009904, locationCode=LC99, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_NETWORK",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "993096113809904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788024660004,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-246-6000-4%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "911.3%2",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
     }
   ],
   "timelog": {
-    "BUILD_RESULTS_RETRIVE_FROM_DB": "1133",
-    "CALL_SOLR_GET_IDS_LIST": "271",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "1080",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "265",
-    "RETRIVE_FROM_DB_COURSE_INFO": "44",
-    "RETRIVE_FROM_DB_RECORDS": "689",
-    "RETRIVE_FROM_DB_RELATIONS": "27",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "935",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "145",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "2685",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "5178",
+    "BUILD_RESULTS_RETRIVE_FROM_DB": "274",
+    "CALL_SOLR_GET_IDS_LIST": "272",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "439",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "40",
+    "RETRIVE_FROM_DB_COURSE_INFO": "39",
+    "RETRIVE_FROM_DB_RECORDS": "133",
+    "RETRIVE_FROM_DB_RELATIONS": "26",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "371",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "68",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1083",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "2078",
     "BUILD_BLEND_AND_CACHE_RESULTS": 0,
-    "BUILD_COMBINED_RESULTS_MAP": 6628,
-    "COMBINED_SEARCH_TIME": 6662,
+    "BUILD_COMBINED_RESULTS_MAP": 3129,
+    "COMBINED_SEARCH_TIME": 3164,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8340,7 +8325,7 @@
       "values": [
         {
           "value": "cze",
-          "count": "110060"
+          "count": "110061"
         },
         {
           "value": "eng",
@@ -8429,7 +8414,7 @@
         },
         {
           "value": "2026",
-          "count": "230"
+          "count": "231"
         }
       ]
     },
@@ -8438,7 +8423,7 @@
       "values": [
         {
           "value": "books",
-          "count": "185075"
+          "count": "185076"
         }
       ]
     },
@@ -8532,15 +8517,15 @@
       "values": [
         {
           "value": "90 days back",
-          "count": "164"
+          "count": "163"
         },
         {
           "value": "30 days back",
-          "count": "50"
+          "count": "51"
         },
         {
           "value": "07 days back",
-          "count": "25"
+          "count": "22"
         }
       ]
     },
@@ -8553,7 +8538,7 @@
         },
         {
           "value": "9904–112771470009904",
-          "count": "37852"
+          "count": "37853"
         }
       ]
     },
@@ -8570,7 +8555,7 @@
         },
         {
           "value": "9904–112771470009904–lc99",
-          "count": "25547"
+          "count": "25548"
         },
         {
           "value": "9904–112771470009904–lc98",
@@ -8647,7 +8632,7 @@
       "values": [
         {
           "value": "available_p",
-          "count": "185075"
+          "count": "185076"
         },
         {
           "value": "open_access",
@@ -8664,11 +8649,11 @@
       "values": [
         {
           "value": "9904",
-          "count": "185075"
+          "count": "185076"
         },
         {
           "value": "9905",
-          "count": "56831"
+          "count": "56833"
         },
         {
           "value": "9908",
