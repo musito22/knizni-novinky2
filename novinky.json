@@ -1,8 +1,8 @@
 {
   "info": {
-    "totalResultsLocal": 185078,
+    "totalResultsLocal": 185091,
     "totalResultsPC": -1,
-    "total": 185078,
+    "total": 185091,
     "first": 1,
     "last": 25
   },
@@ -90,7 +90,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -425,7 +425,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -720,7 +720,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -1031,7 +1031,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -1350,7 +1350,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -1758,7 +1758,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -2117,7 +2117,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -2425,7 +2425,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -2744,7 +2744,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -3066,7 +3066,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -3374,7 +3374,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -3704,7 +3704,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -4056,7 +4056,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -4365,7 +4365,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -4735,7 +4735,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -5277,7 +5277,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -5605,7 +5605,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -5915,7 +5915,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -6220,7 +6220,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -6531,7 +6531,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -6852,7 +6852,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -7159,7 +7159,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -7475,7 +7475,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -7795,7 +7795,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -8108,7 +8108,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2980982"
+            "1.2990358"
           ],
           "isDedup": false
         },
@@ -8338,20 +8338,20 @@
     }
   ],
   "timelog": {
-    "BUILD_RESULTS_RETRIVE_FROM_DB": "293",
-    "CALL_SOLR_GET_IDS_LIST": "274",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "550",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "53",
-    "RETRIVE_FROM_DB_COURSE_INFO": "39",
-    "RETRIVE_FROM_DB_RECORDS": "134",
-    "RETRIVE_FROM_DB_RELATIONS": "26",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "473",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "77",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1054",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "2182",
+    "BUILD_RESULTS_RETRIVE_FROM_DB": "266",
+    "CALL_SOLR_GET_IDS_LIST": "329",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "589",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "42",
+    "RETRIVE_FROM_DB_COURSE_INFO": "33",
+    "RETRIVE_FROM_DB_RECORDS": "129",
+    "RETRIVE_FROM_DB_RELATIONS": "23",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "524",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "65",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1027",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "2222",
     "BUILD_BLEND_AND_CACHE_RESULTS": 0,
-    "BUILD_COMBINED_RESULTS_MAP": 3290,
-    "COMBINED_SEARCH_TIME": 3322,
+    "BUILD_COMBINED_RESULTS_MAP": 3323,
+    "COMBINED_SEARCH_TIME": 3359,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8361,27 +8361,27 @@
       "values": [
         {
           "value": "cze",
-          "count": "110064"
+          "count": "110072"
         },
         {
           "value": "eng",
-          "count": "41882"
+          "count": "41883"
         },
         {
           "value": "ger",
-          "count": "32556"
+          "count": "32554"
         },
         {
           "value": "slo",
-          "count": "6037"
+          "count": "6038"
         },
         {
           "value": "rus",
-          "count": "5816"
+          "count": "5821"
         },
         {
           "value": "fre",
-          "count": "5412"
+          "count": "5413"
         },
         {
           "value": "lat",
@@ -8459,7 +8459,7 @@
       "values": [
         {
           "value": "books",
-          "count": "185078"
+          "count": "185091"
         }
       ]
     },
@@ -8516,7 +8516,7 @@
         },
         {
           "value": "hydrobiologie",
-          "count": "1485"
+          "count": "1488"
         },
         {
           "value": "němčina",
@@ -8536,7 +8536,7 @@
         },
         {
           "value": "entomologie",
-          "count": "1739"
+          "count": "1740"
         },
         {
           "value": "Životní prostředí a jeho ochrana",
@@ -8553,7 +8553,7 @@
       "values": [
         {
           "value": "90 days back",
-          "count": "161"
+          "count": "158"
         },
         {
           "value": "30 days back",
@@ -8561,7 +8561,7 @@
         },
         {
           "value": "07 days back",
-          "count": "8"
+          "count": "3"
         }
       ]
     },
@@ -8570,7 +8570,7 @@
       "values": [
         {
           "value": "9904–112771190009904",
-          "count": "156727"
+          "count": "156740"
         },
         {
           "value": "9904–112771470009904",
@@ -8587,7 +8587,7 @@
         },
         {
           "value": "9904–112771190009904–akskl",
-          "count": "30993"
+          "count": "31007"
         },
         {
           "value": "9904–112771470009904–lc99",
@@ -8615,7 +8615,7 @@
         },
         {
           "value": "9904–112771190009904–avcr",
-          "count": "5254"
+          "count": "5259"
         },
         {
           "value": "9904–112771190009904–daad",
@@ -8668,7 +8668,7 @@
       "values": [
         {
           "value": "available_p",
-          "count": "185078"
+          "count": "185091"
         },
         {
           "value": "open_access",
@@ -8685,11 +8685,11 @@
       "values": [
         {
           "value": "9904",
-          "count": "185078"
+          "count": "185091"
         },
         {
           "value": "9905",
-          "count": "56837"
+          "count": "56838"
         },
         {
           "value": "9908",
