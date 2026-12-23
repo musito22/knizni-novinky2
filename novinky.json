@@ -66,7 +66,6 @@
             "zdravotnictví",
             "ošetřovatelství",
             "zdravotní sestry",
-            "Ošetřovatelství. Domácí péče",
             "health service",
             "nursing",
             "practical nurses"
@@ -90,7 +89,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -425,7 +424,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -720,7 +719,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -1031,7 +1030,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -1350,7 +1349,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -1758,7 +1757,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -2090,7 +2089,6 @@
             "knížata",
             "pastorace",
             "křesťanství a společnost",
-            "Křesťanství",
             "archbishops",
             "princes",
             "pastoral care",
@@ -2117,7 +2115,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -2425,7 +2423,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -2744,7 +2742,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -3066,7 +3064,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -3374,7 +3372,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -3704,7 +3702,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -4056,7 +4054,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -4342,7 +4340,6 @@
           "subject": [
             "masožravé rostliny",
             "obecná botanika",
-            "Botanika systematická",
             "carnivorous plants",
             "general botany"
           ]
@@ -4365,7 +4362,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -4711,7 +4708,6 @@
           ],
           "subject": [
             "cévnaté rostliny",
-            "Botanika systematická",
             "vascular plants",
             "Slovensko",
             "Slovakia"
@@ -4735,7 +4731,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -5277,7 +5273,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -5605,7 +5601,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -5915,7 +5911,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -6220,7 +6216,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -6531,7 +6527,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -6852,7 +6848,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -7159,7 +7155,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -7475,7 +7471,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -7795,7 +7791,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -8108,7 +8104,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2990358"
+            "1.2898108"
           ],
           "isDedup": false
         },
@@ -8339,19 +8335,19 @@
   ],
   "timelog": {
     "BUILD_RESULTS_RETRIVE_FROM_DB": "266",
-    "CALL_SOLR_GET_IDS_LIST": "329",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "589",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "42",
-    "RETRIVE_FROM_DB_COURSE_INFO": "33",
-    "RETRIVE_FROM_DB_RECORDS": "129",
+    "CALL_SOLR_GET_IDS_LIST": "412",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "595",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "41",
+    "RETRIVE_FROM_DB_COURSE_INFO": "39",
+    "RETRIVE_FROM_DB_RECORDS": "120",
     "RETRIVE_FROM_DB_RELATIONS": "23",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "524",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "65",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1027",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "2222",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "522",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "73",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "996",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "2278",
     "BUILD_BLEND_AND_CACHE_RESULTS": 0,
-    "BUILD_COMBINED_RESULTS_MAP": 3323,
-    "COMBINED_SEARCH_TIME": 3359,
+    "BUILD_COMBINED_RESULTS_MAP": 3355,
+    "COMBINED_SEARCH_TIME": 3382,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8467,14 +8463,6 @@
       "name": "topic",
       "values": [
         {
-          "value": "Beletrie",
-          "count": "5075"
-        },
-        {
-          "value": "Křesťanství",
-          "count": "4700"
-        },
-        {
           "value": "Česko",
           "count": "3859"
         },
@@ -8483,24 +8471,16 @@
           "count": "3322"
         },
         {
-          "value": "Ryby. Rybářství. Akvaristika. Nemoci ryb",
-          "count": "2803"
-        },
-        {
-          "value": "Náboženství",
-          "count": "2826"
-        },
-        {
           "value": "dějiny",
           "count": "2170"
         },
         {
           "value": "angličtina",
-          "count": "2079"
+          "count": "2023"
         },
         {
           "value": "čeština",
-          "count": "1998"
+          "count": "1924"
         },
         {
           "value": "19.-20. století",
@@ -8520,31 +8500,47 @@
         },
         {
           "value": "němčina",
-          "count": "1511"
-        },
-        {
-          "value": "Malířství. Sochařství",
-          "count": "1432"
-        },
-        {
-          "value": "Biografie",
-          "count": "1992"
-        },
-        {
-          "value": "Management. Řízení. Řízení a správa podniku",
-          "count": "1266"
+          "count": "1468"
         },
         {
           "value": "entomologie",
-          "count": "1740"
+          "count": "1255"
         },
         {
-          "value": "Životní prostředí a jeho ochrana",
-          "count": "1242"
+          "value": "ryby",
+          "count": "1174"
         },
         {
-          "value": "Zemědělství. Agrotechnika. Agroekologie",
-          "count": "1224"
+          "value": "Evropa",
+          "count": "1161"
+        },
+        {
+          "value": "19. století",
+          "count": "1155"
+        },
+        {
+          "value": "Československo",
+          "count": "1126"
+        },
+        {
+          "value": "chov ryb",
+          "count": "1100"
+        },
+        {
+          "value": "matematika",
+          "count": "1086"
+        },
+        {
+          "value": "ekologie",
+          "count": "1089"
+        },
+        {
+          "value": "Czechia",
+          "count": "1065"
+        },
+        {
+          "value": "filozofie",
+          "count": "1035"
         }
       ]
     },
@@ -8557,11 +8553,7 @@
         },
         {
           "value": "30 days back",
-          "count": "51"
-        },
-        {
-          "value": "07 days back",
-          "count": "3"
+          "count": "50"
         }
       ]
     },
@@ -8583,7 +8575,7 @@
       "values": [
         {
           "value": "9904–112771190009904–akvv",
-          "count": "95140"
+          "count": "95133"
         },
         {
           "value": "9904–112771190009904–akskl",
@@ -8607,7 +8599,7 @@
         },
         {
           "value": "9904–112771190009904–akzam",
-          "count": "7796"
+          "count": "7803"
         },
         {
           "value": "9904–112771190009904–rak",
