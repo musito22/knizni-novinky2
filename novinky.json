@@ -1,8 +1,8 @@
 {
   "info": {
-    "totalResultsLocal": 185089,
+    "totalResultsLocal": 185088,
     "totalResultsPC": -1,
-    "total": 185089,
+    "total": 185088,
     "first": 1,
     "last": 25
   },
@@ -89,7 +89,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -353,7 +353,7 @@
     {
       "context": "L",
       "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/990002967350109904",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/990002967050109904",
       "pnx": {
         "display": {
           "source": [
@@ -363,59 +363,86 @@
             "book"
           ],
           "language": [
-            "eng"
+            "cze"
           ],
           "title": [
-            "Gardens in the work of Virginia Woolf : nature, modernity and the politics of space"
+            "Nemoci zvířat zájmových chovů. Ptáci"
           ],
           "format": [
-            "viii, 252 stran : ilustrace ; 25 cm"
+            "363 stran : ilustrace (převážně barevné) ; 29 cm"
           ],
           "identifier": [
-            "$$CISBN$$V978-1-4744-9453-3"
+            "$$CISBN$$V978-80-88306-37-5"
           ],
           "creationdate": [
             "2026"
           ],
           "creator": [
-            "Jakubowicz, Karina$$QJakubowicz, Karina"
+            "Knotek, Zdeněk, 1956-$$QKnotek, Zdeněk"
           ],
           "publisher": [
-            "Edinburgh : Edinburgh University Press"
+            "Praha : Profi Press, s.r.o."
           ],
           "mms": [
-            "990002967350109904"
+            "990002967050109904"
+          ],
+          "contributor": [
+            "Doneley, Bob$$QDoneley, Bob",
+            "Dorrestein, G. M., 1946-$$QDorrestein, G. M.",
+            "Dvořáková, Radka$$QDvořáková, Radka",
+            "Gartrell, Brett$$QGartrell, Brett",
+            "Grymová, Veronika, 1970-$$QGrymová, Veronika",
+            "Häbich, Annett-Carolin, 1977-$$QHäbich, Annett-Carolin",
+            "Hájková, Pavlína$$QHájková, Pavlína",
+            "Halán, Miloš$$QHalán, Miloš",
+            "Johnson, Robert, 1953-$$QJohnson, Robert",
+            "Knotková, Zora$$QKnotková, Zora",
+            "Kolářová, Lada$$QKolářová, Lada",
+            "Ptáček, Martin$$QPtáček, Martin",
+            "Simandlová, Martina, 1983-$$QSimandlová, Martina",
+            "Trhoňová, Veronika, 1989-$$QTrhoňová, Veronika",
+            "Vaidlová, Helena, 1980-$$QVaidlová, Helena",
+            "Vlašín, Mojmír, 1954-$$QVlašín, Mojmír",
+            "Vrbasová, Lenka$$QVrbasová, Lenka",
+            "Zijun, Wu$$QZijun, Wu",
+            "Profi Press (vydavatelství)$$QProfi Press (vydavatelství)"
+          ],
+          "addtitle": [
+            "Ptáci"
+          ],
+          "edition": [
+            "První vydání"
+          ],
+          "series": [
+            "Veterinářství$$QVeterinářství"
           ],
           "genre": [
-            "monografie",
-            "monographs"
+            "kolektivní monografie"
           ],
           "place": [
-            "Edinburgh :"
+            "Praha :"
           ],
           "version": [
             "0"
           ],
           "subject": [
-            "20. století",
-            "20th century",
-            "anglicky psaná próza",
-            "literární náměty",
-            "Angličtina - literatura",
-            "prose literature in English",
-            "literary themes"
+            "veterinární patologie",
+            "veterinární lékařství",
+            "nemoci domácích zvířat",
+            "zájmová zvířata",
+            "ptáci"
           ]
         },
         "control": {
           "sourcerecordid": [
-            "990002967350109904"
+            "990002967050109904"
           ],
           "recordid": [
-            "alma990002967350109904"
+            "alma990002967050109904"
           ],
           "sourceid": "alma",
           "originalsourceid": [
-            "000296735-JCU01"
+            "990002967050109904"
           ],
           "sourcesystem": [
             "ILS"
@@ -424,44 +451,94 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
         "addata": {
           "aulast": [
-            "Jakubowicz"
+            "Knotek"
           ],
           "aufirst": [
-            "Karina"
+            "Zdeněk"
           ],
           "auinit": [
-            "K"
+            "Z"
           ],
           "au": [
-            "Jakubowicz, Karina"
+            "Knotek, Zdeněk"
+          ],
+          "addau": [
+            "Doneley, Bob",
+            "Dorrestein, G. M.",
+            "Dvořáková, Radka",
+            "Gartrell, Brett",
+            "Grymová, Veronika",
+            "Häbich, Annett-Carolin",
+            "Hájková, Pavlína",
+            "Halán, Miloš",
+            "Johnson, Robert",
+            "Knotková, Zora",
+            "Kolářová, Lada",
+            "Ptáček, Martin",
+            "Simandlová, Martina",
+            "Trhoňová, Veronika",
+            "Vaidlová, Helena",
+            "Vlašín, Mojmír",
+            "Vrbasová, Lenka",
+            "Zijun, Wu",
+            "Profi Press (vydavatelství)"
           ],
           "creatorfull": [
-            "$$NJakubowicz, Karina$$LJakubowicz$$FKarina$$Rauthor"
+            "$$NKnotek, Zdeněk$$LKnotek$$FZdeněk$$Rauthor"
+          ],
+          "contributorfull": [
+            "$$NDoneley, Bob$$LDoneley$$FBob$$Rcontributor",
+            "$$NDorrestein, G. M.$$Rcontributor",
+            "$$NDvořáková, Radka$$Rcontributor",
+            "$$NGartrell, Brett$$Rcontributor",
+            "$$NGrymová, Veronika$$Rcontributor",
+            "$$NHäbich, Annett-Carolin$$Rcontributor",
+            "$$NHájková, Pavlína$$Rcontributor",
+            "$$NHalán, Miloš$$Rcontributor",
+            "$$NJohnson, Robert$$Rcontributor",
+            "$$NKnotková, Zora$$Rcontributor",
+            "$$NKolářová, Lada$$Rcontributor",
+            "$$NPtáček, Martin$$Rcontributor",
+            "$$NSimandlová, Martina$$Rcontributor",
+            "$$NTrhoňová, Veronika$$Rcontributor",
+            "$$NVaidlová, Helena$$Rcontributor",
+            "$$NVlašín, Mojmír$$Rcontributor",
+            "$$NVrbasová, Lenka$$Rcontributor",
+            "$$NZijun, Wu$$Rcontributor"
+          ],
+          "addtitle": [
+            "Ptáci"
           ],
           "date": [
-            "2026 - 2026",
             "2026"
           ],
           "isbn": [
-            "978-1-4744-9453-3"
+            "978-80-88306-37-5"
           ],
           "notes": [
-            "Obsahuje bibliografické odkazy a rejstřík"
+            "Obsahuje bibliografii a rejstřík"
           ],
           "cop": [
-            "Edinburgh"
+            "Praha"
           ],
           "pub": [
-            "Edinburgh University Press"
+            "Profi Press, s.r.o."
           ],
           "oclcid": [
-            "(aleph)296735jcu01"
+            "(cz-cbkju)000296705",
+            "(aleph)296705jcu01"
+          ],
+          "edition": [
+            "První vydání"
+          ],
+          "seriestitle": [
+            "Veterinářství"
           ],
           "format": [
             "book"
@@ -473,15 +550,15 @@
             "BOOK"
           ],
           "btitle": [
-            "Gardens in the work of Virginia Woolf : nature, modernity and the politics of space"
+            "Nemoci zvířat zájmových chovů. Ptáci"
           ]
         },
         "sort": {
           "title": [
-            "Gardens in the work of Virginia Woolf : nature, modernity and the politics of space /"
+            "Nemoci zvířat zájmových chovů. Ptáci /"
           ],
           "author": [
-            "Jakubowicz, Karina"
+            "Knotek, Zdeněk, 1956-"
           ],
           "creationdate": [
             "2026"
@@ -499,16 +576,16 @@
           "organization": "420CARDS_JCU",
           "libraryCode": "AK",
           "availabilityStatus": "unavailable",
-          "subLocation": "AK (volný výběr)",
-          "subLocationCode": "AKVV",
+          "subLocation": "AK (zaměstnanecká výpujčka)",
+          "subLocationCode": "AKZAM",
           "mainLocation": "Academic Library of the University of South Bohemia",
           "callNumber": "",
           "callNumberType": "#",
           "holdingURL": "OVP",
           "adaptorid": "ALMA_01",
-          "ilsApiId": "990002967350109904",
-          "holdId": "2246497100009904",
-          "holKey": "HoldingResultKey [mid=2246497100009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+          "ilsApiId": "990002967050109904",
+          "holdId": "2246480110009904",
+          "holKey": "HoldingResultKey [mid=2246480110009904, libraryId=112771190009904, locationCode=AKZAM, callNumber=null]",
           "matchForHoldings": [
             {
               "matchOn": "MainLocation",
@@ -530,16 +607,16 @@
             "organization": "420CARDS_JCU",
             "libraryCode": "AK",
             "availabilityStatus": "unavailable",
-            "subLocation": "AK (volný výběr)",
-            "subLocationCode": "AKVV",
+            "subLocation": "AK (zaměstnanecká výpujčka)",
+            "subLocationCode": "AKZAM",
             "mainLocation": "Academic Library of the University of South Bohemia",
             "callNumber": "",
             "callNumberType": "#",
             "holdingURL": "OVP",
             "adaptorid": "ALMA_01",
-            "ilsApiId": "990002967350109904",
-            "holdId": "2246497100009904",
-            "holKey": "HoldingResultKey [mid=2246497100009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+            "ilsApiId": "990002967050109904",
+            "holdId": "2246480110009904",
+            "holKey": "HoldingResultKey [mid=2246480110009904, libraryId=112771190009904, locationCode=AKZAM, callNumber=null]",
             "matchForHoldings": [
               {
                 "matchOn": "MainLocation",
@@ -581,7 +658,7 @@
         "feDisplayOtherLocations": false,
         "almaInstitutionsList": [],
         "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_JCU",
+        "recordOwner": "420CARDS_NETWORK",
         "hasFilteredServices": null,
         "digitalAuxiliaryMode": false,
         "digitalAuxiliaryThumbnail": false,
@@ -598,7 +675,7 @@
                 "isLinktoOnline": false,
                 "getItTabText": "service_getit",
                 "adaptorid": "ALMA_01",
-                "ilsApiId": "990002967350109904",
+                "ilsApiId": "990002967050109904",
                 "link": "OVP",
                 "inst4opac": "420CARDS_JCU",
                 "displayText": null,
@@ -612,13 +689,13 @@
           {
             "@id": ":_0",
             "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781474494533,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788088306375,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
             "displayLabel": "thumbnail"
           },
           {
             "@id": ":_1",
             "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-1-4744-9453-3%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-88306-37-5%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
             "displayLabel": "thumbnail"
           }
         ],
@@ -632,314 +709,8 @@
         },
         "bibVirtualBrowseObject": {
           "isVirtualBrowseEnabled": true,
-          "callNumber": "821 111 3",
-          "callNumberBrowseField": "MRF"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/990002967340109904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "eng"
-          ],
-          "title": [
-            "Virginia Woolf's microgenesis : mental states and conceptual worlds"
-          ],
-          "format": [
-            "ix, 189 stran ; 24 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-1-032-61691-9"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Kearns, James, 1947-$$QKearns, James"
-          ],
-          "publisher": [
-            "New York ; London : Routledge, Taylor & Francis Group"
-          ],
-          "mms": [
-            "990002967340109904"
-          ],
-          "edition": [
-            "First published"
-          ],
-          "series": [
-            "Routledge studies in twentieth-century literature$$QRoutledge studies in twentieth-century literature"
-          ],
-          "genre": [
-            "monografie",
-            "monographs"
-          ],
-          "place": [
-            "New York ; London :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "Woolf, Virginia, 1882-1941",
-            "20. století",
-            "20th century",
-            "anglicky psaná próza",
-            "literární náměty",
-            "Angličtina - literatura",
-            "prose literature in English",
-            "literary theory",
-            "literary themes"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "990002967340109904"
-          ],
-          "recordid": [
-            "alma990002967340109904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "000296734-JCU01"
-          ],
-          "sourcesystem": [
-            "ILS"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2893891"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "originatingSystemIDAuthor": [
-            "mub2017960066"
-          ],
-          "originatingSystemIDSubject": [
-            "jn19990009273"
-          ],
-          "aulast": [
-            "Kearns"
-          ],
-          "aufirst": [
-            "James"
-          ],
-          "auinit": [
-            "J"
-          ],
-          "au": [
-            "Kearns, James"
-          ],
-          "creatorfull": [
-            "$$NKearns, James$$LKearns$$FJames$$Rauthor"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-1-032-61691-9"
-          ],
-          "notes": [
-            "Obsahuje bibliografické odkazy a rejstřík"
-          ],
-          "cop": [
-            "New York"
-          ],
-          "pub": [
-            "Routledge, Taylor & Francis Group"
-          ],
-          "oclcid": [
-            "(aleph)296734jcu01"
-          ],
-          "edition": [
-            "First published"
-          ],
-          "seriestitle": [
-            "Routledge studies in twentieth-century literature"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Virginia Woolf's microgenesis : mental states and conceptual worlds"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Virginia Woolf's microgenesis : mental states and conceptual worlds /"
-          ],
-          "author": [
-            "Kearns, James, 1947-"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
-          "availabilityStatus": "available",
-          "subLocation": "AK (volný výběr)",
-          "subLocationCode": "AKVV",
-          "mainLocation": "Academic Library of the University of South Bohemia",
-          "callNumber": "",
-          "callNumberType": "8",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "990002967340109904",
-          "holdId": "2246497160009904",
-          "holKey": "HoldingResultKey [mid=2246497160009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "available",
-            "subLocation": "AK (volný výběr)",
-            "subLocationCode": "AKVV",
-            "mainLocation": "Academic Library of the University of South Bohemia",
-            "callNumber": "",
-            "callNumberType": "8",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "990002967340109904",
-            "holdId": "2246497160009904",
-            "holKey": "HoldingResultKey [mid=2246497160009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "available_in_library"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_JCU",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "990002967340109904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781032616919,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-1-032-61691-9%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "821 111 3",
-          "callNumberBrowseField": "MRF"
+          "callNumber": "598.2",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
         }
       }
     },
@@ -1006,7 +777,6 @@
             "mluvnice",
             "morfologie (lingvistika)",
             "počítačová lingvistika",
-            "Lingvistika. Jazyky. Překladatelství",
             "grammar",
             "morphology (linguistics)",
             "computational linguistics"
@@ -1021,7 +791,7 @@
           ],
           "sourceid": "alma",
           "originalsourceid": [
-            "000296725-JCU01"
+            "990002967250109904"
           ],
           "sourcesystem": [
             "ILS"
@@ -1030,7 +800,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -1205,7 +975,7 @@
         "feDisplayOtherLocations": false,
         "almaInstitutionsList": [],
         "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_JCU",
+        "recordOwner": "420CARDS_NETWORK",
         "hasFilteredServices": null,
         "digitalAuxiliaryMode": false,
         "digitalAuxiliaryThumbnail": false,
@@ -1257,6 +1027,591 @@
         "bibVirtualBrowseObject": {
           "isVirtualBrowseEnabled": true,
           "callNumber": "810:322",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/990002967350109904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Gardens in the work of Virginia Woolf : nature, modernity and the politics of space"
+          ],
+          "format": [
+            "viii, 252 stran : ilustrace ; 25 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-1-4744-9453-3"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Jakubowicz, Karina$$QJakubowicz, Karina"
+          ],
+          "publisher": [
+            "Edinburgh : Edinburgh University Press"
+          ],
+          "mms": [
+            "990002967350109904"
+          ],
+          "genre": [
+            "monografie",
+            "monographs"
+          ],
+          "place": [
+            "Edinburgh :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "20. století",
+            "20th century",
+            "anglicky psaná próza",
+            "literární náměty",
+            "prose literature in English",
+            "literary themes"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "990002967350109904"
+          ],
+          "recordid": [
+            "alma990002967350109904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "990002967350109904"
+          ],
+          "sourcesystem": [
+            "ILS"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2893246"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "aulast": [
+            "Jakubowicz"
+          ],
+          "aufirst": [
+            "Karina"
+          ],
+          "auinit": [
+            "K"
+          ],
+          "au": [
+            "Jakubowicz, Karina"
+          ],
+          "creatorfull": [
+            "$$NJakubowicz, Karina$$LJakubowicz$$FKarina$$Rauthor"
+          ],
+          "date": [
+            "2026 - 2026",
+            "2026"
+          ],
+          "isbn": [
+            "978-1-4744-9453-3"
+          ],
+          "notes": [
+            "Obsahuje bibliografické odkazy a rejstřík"
+          ],
+          "cop": [
+            "Edinburgh"
+          ],
+          "pub": [
+            "Edinburgh University Press"
+          ],
+          "oclcid": [
+            "(aleph)296735jcu01"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Gardens in the work of Virginia Woolf : nature, modernity and the politics of space"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Gardens in the work of Virginia Woolf : nature, modernity and the politics of space /"
+          ],
+          "author": [
+            "Jakubowicz, Karina"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "AK",
+          "availabilityStatus": "unavailable",
+          "subLocation": "AK (volný výběr)",
+          "subLocationCode": "AKVV",
+          "mainLocation": "Academic Library of the University of South Bohemia",
+          "callNumber": "",
+          "callNumberType": "#",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "990002967350109904",
+          "holdId": "2246497100009904",
+          "holKey": "HoldingResultKey [mid=2246497100009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "AK",
+            "availabilityStatus": "unavailable",
+            "subLocation": "AK (volný výběr)",
+            "subLocationCode": "AKVV",
+            "mainLocation": "Academic Library of the University of South Bohemia",
+            "callNumber": "",
+            "callNumberType": "#",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "990002967350109904",
+            "holdId": "2246497100009904",
+            "holKey": "HoldingResultKey [mid=2246497100009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "unavailable"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "990002967350109904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781474494533,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-1-4744-9453-3%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "82%7.04",
+          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
+        }
+      }
+    },
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/990002967340109904",
+      "pnx": {
+        "display": {
+          "source": [
+            "Alma"
+          ],
+          "type": [
+            "book"
+          ],
+          "language": [
+            "eng"
+          ],
+          "title": [
+            "Virginia Woolf's microgenesis : mental states and conceptual worlds"
+          ],
+          "format": [
+            "ix, 189 stran ; 24 cm"
+          ],
+          "identifier": [
+            "$$CISBN$$V978-1-032-61691-9"
+          ],
+          "creationdate": [
+            "2026"
+          ],
+          "creator": [
+            "Kearns, James, 1947-$$QKearns, James"
+          ],
+          "publisher": [
+            "New York ; London : Routledge, Taylor & Francis Group"
+          ],
+          "mms": [
+            "990002967340109904"
+          ],
+          "edition": [
+            "First published"
+          ],
+          "series": [
+            "Routledge studies in twentieth-century literature$$QRoutledge studies in twentieth-century literature"
+          ],
+          "genre": [
+            "monografie",
+            "monographs"
+          ],
+          "place": [
+            "New York ; London :"
+          ],
+          "version": [
+            "0"
+          ],
+          "subject": [
+            "Woolf, Virginia, 1882-1941",
+            "20. století",
+            "20th century",
+            "anglicky psaná próza",
+            "literární náměty",
+            "prose literature in English",
+            "literary theory",
+            "literary themes"
+          ]
+        },
+        "control": {
+          "sourcerecordid": [
+            "990002967340109904"
+          ],
+          "recordid": [
+            "alma990002967340109904"
+          ],
+          "sourceid": "alma",
+          "originalsourceid": [
+            "990002967340109904"
+          ],
+          "sourcesystem": [
+            "ILS"
+          ],
+          "sourceformat": [
+            "MARC21"
+          ],
+          "score": [
+            "1.2893246"
+          ],
+          "isDedup": false
+        },
+        "addata": {
+          "aulast": [
+            "Kearns"
+          ],
+          "aufirst": [
+            "James"
+          ],
+          "auinit": [
+            "J"
+          ],
+          "au": [
+            "Kearns, James"
+          ],
+          "creatorfull": [
+            "$$NKearns, James$$LKearns$$FJames$$Rauthor"
+          ],
+          "date": [
+            "2026"
+          ],
+          "isbn": [
+            "978-1-032-61691-9"
+          ],
+          "notes": [
+            "Obsahuje bibliografické odkazy a rejstřík"
+          ],
+          "cop": [
+            "New York"
+          ],
+          "pub": [
+            "Routledge, Taylor & Francis Group"
+          ],
+          "oclcid": [
+            "(aleph)296734jcu01"
+          ],
+          "edition": [
+            "First published"
+          ],
+          "seriestitle": [
+            "Routledge studies in twentieth-century literature"
+          ],
+          "format": [
+            "book"
+          ],
+          "genre": [
+            "book"
+          ],
+          "ristype": [
+            "BOOK"
+          ],
+          "btitle": [
+            "Virginia Woolf's microgenesis : mental states and conceptual worlds"
+          ]
+        },
+        "sort": {
+          "title": [
+            "Virginia Woolf's microgenesis : mental states and conceptual worlds /"
+          ],
+          "author": [
+            "Kearns, James, 1947-"
+          ],
+          "creationdate": [
+            "2026"
+          ]
+        },
+        "facets": {
+          "frbrtype": [
+            "6"
+          ]
+        }
+      },
+      "delivery": {
+        "bestlocation": {
+          "isValidUser": true,
+          "organization": "420CARDS_JCU",
+          "libraryCode": "AK",
+          "availabilityStatus": "available",
+          "subLocation": "AK (volný výběr)",
+          "subLocationCode": "AKVV",
+          "mainLocation": "Academic Library of the University of South Bohemia",
+          "callNumber": "",
+          "callNumberType": "8",
+          "holdingURL": "OVP",
+          "adaptorid": "ALMA_01",
+          "ilsApiId": "990002967340109904",
+          "holdId": "2246497160009904",
+          "holKey": "HoldingResultKey [mid=2246497160009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+          "matchForHoldings": [
+            {
+              "matchOn": "MainLocation",
+              "holdingRecord": "852##b"
+            }
+          ],
+          "stackMapUrl": "",
+          "relatedTitle": null,
+          "translateRelatedTitle": null,
+          "yearFilter": null,
+          "volumeFilter": null,
+          "singleUnavailableItemProcessType": null,
+          "boundWith": false,
+          "@id": "_:0"
+        },
+        "holding": [
+          {
+            "isValidUser": true,
+            "organization": "420CARDS_JCU",
+            "libraryCode": "AK",
+            "availabilityStatus": "available",
+            "subLocation": "AK (volný výběr)",
+            "subLocationCode": "AKVV",
+            "mainLocation": "Academic Library of the University of South Bohemia",
+            "callNumber": "",
+            "callNumberType": "8",
+            "holdingURL": "OVP",
+            "adaptorid": "ALMA_01",
+            "ilsApiId": "990002967340109904",
+            "holdId": "2246497160009904",
+            "holKey": "HoldingResultKey [mid=2246497160009904, libraryId=112771190009904, locationCode=AKVV, callNumber=null]",
+            "matchForHoldings": [
+              {
+                "matchOn": "MainLocation",
+                "holdingRecord": "852##b"
+              }
+            ],
+            "stackMapUrl": "",
+            "relatedTitle": null,
+            "translateRelatedTitle": null,
+            "yearFilter": null,
+            "volumeFilter": null,
+            "singleUnavailableItemProcessType": null,
+            "boundWith": false,
+            "@id": "_:0"
+          }
+        ],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "filteredByGroupServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": [
+          "Alma-P"
+        ],
+        "serviceMode": [
+          "ovp"
+        ],
+        "availability": [
+          "available_in_library"
+        ],
+        "availabilityLinks": [
+          "detailsgetit1"
+        ],
+        "availabilityLinksUrl": [],
+        "displayedAvailability": null,
+        "displayLocation": true,
+        "additionalLocations": false,
+        "titleRequestableAtItemLevel": false,
+        "physicalItemTextCodes": null,
+        "feDisplayOtherLocations": false,
+        "almaInstitutionsList": [],
+        "recordInstitutionCode": null,
+        "recordOwner": "420CARDS_NETWORK",
+        "hasFilteredServices": null,
+        "digitalAuxiliaryMode": false,
+        "digitalAuxiliaryThumbnail": false,
+        "hideResourceSharing": false,
+        "sharedDigitalCandidates": null,
+        "consolidatedCoverage": null,
+        "electronicContextObjectId": null,
+        "almaOpenurl": null,
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "adaptorid": "ALMA_01",
+                "ilsApiId": "990002967340109904",
+                "link": "OVP",
+                "inst4opac": "420CARDS_JCU",
+                "displayText": null,
+                "@id": "_:0"
+              }
+            ]
+          }
+        ],
+        "physicalServiceId": null,
+        "link": [
+          {
+            "@id": ":_0",
+            "linkType": "thumbnail",
+            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9781032616919,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
+            "displayLabel": "thumbnail"
+          },
+          {
+            "@id": ":_1",
+            "linkType": "thumbnail",
+            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-1-032-61691-9%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
+            "displayLabel": "thumbnail"
+          }
+        ],
+        "hasD": null
+      },
+      "enrichment": {
+        "virtualBrowseObject": {
+          "isVirtualBrowseEnabled": false,
+          "callNumber": "",
+          "callNumberBrowseField": ""
+        },
+        "bibVirtualBrowseObject": {
+          "isVirtualBrowseEnabled": true,
+          "callNumber": "82%7.04",
           "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
         }
       }
@@ -1324,7 +1679,6 @@
             "hospitalizované děti",
             "dětské hry",
             "psychologie dítěte",
-            "Rekreace.Volný čas. Zábava. Hry",
             "ill children",
             "hospitalized children",
             "children's games",
@@ -1340,7 +1694,7 @@
           ],
           "sourceid": "alma",
           "originalsourceid": [
-            "000296721-JCU01"
+            "990002967210109904"
           ],
           "sourcesystem": [
             "ILS"
@@ -1349,7 +1703,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -1579,7 +1933,7 @@
         "feDisplayOtherLocations": true,
         "almaInstitutionsList": [],
         "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_JCU",
+        "recordOwner": "420CARDS_NETWORK",
         "hasFilteredServices": null,
         "digitalAuxiliaryMode": false,
         "digitalAuxiliaryThumbnail": false,
@@ -1650,372 +2004,7 @@
         },
         "bibVirtualBrowseObject": {
           "isVirtualBrowseEnabled": true,
-          "callNumber": "'035",
-          "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
-        }
-      }
-    },
-    {
-      "context": "L",
-      "adaptor": "Local Search Engine",
-      "@id": "https://eu06.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/990002967050109904",
-      "pnx": {
-        "display": {
-          "source": [
-            "Alma"
-          ],
-          "type": [
-            "book"
-          ],
-          "language": [
-            "cze"
-          ],
-          "title": [
-            "Nemoci zvířat zájmových chovů. Ptáci"
-          ],
-          "format": [
-            "363 stran : ilustrace (převážně barevné) ; 29 cm"
-          ],
-          "identifier": [
-            "$$CISBN$$V978-80-88306-37-5"
-          ],
-          "creationdate": [
-            "2026"
-          ],
-          "creator": [
-            "Knotek, Zdeněk, 1956-$$QKnotek, Zdeněk"
-          ],
-          "publisher": [
-            "Praha : Profi Press, s.r.o."
-          ],
-          "mms": [
-            "990002967050109904"
-          ],
-          "contributor": [
-            "Doneley, Bob$$QDoneley, Bob",
-            "Dorrestein, G. M., 1946-$$QDorrestein, G. M.",
-            "Dvořáková, Radka$$QDvořáková, Radka",
-            "Gartrell, Brett$$QGartrell, Brett",
-            "Grymová, Veronika, 1970-$$QGrymová, Veronika",
-            "Häbich, Annett-Carolin, 1977-$$QHäbich, Annett-Carolin",
-            "Hájková, Pavlína$$QHájková, Pavlína",
-            "Halán, Miloš$$QHalán, Miloš",
-            "Johnson, Robert, 1953-$$QJohnson, Robert",
-            "Knotková, Zora$$QKnotková, Zora",
-            "Kolářová, Lada$$QKolářová, Lada",
-            "Ptáček, Martin$$QPtáček, Martin",
-            "Simandlová, Martina, 1983-$$QSimandlová, Martina",
-            "Trhoňová, Veronika, 1989-$$QTrhoňová, Veronika",
-            "Vaidlová, Helena, 1980-$$QVaidlová, Helena",
-            "Vlašín, Mojmír, 1954-$$QVlašín, Mojmír",
-            "Vrbasová, Lenka$$QVrbasová, Lenka",
-            "Zijun, Wu$$QZijun, Wu",
-            "Profi Press (vydavatelství)$$QProfi Press (vydavatelství)"
-          ],
-          "addtitle": [
-            "Ptáci"
-          ],
-          "edition": [
-            "První vydání"
-          ],
-          "series": [
-            "Veterinářství$$QVeterinářství"
-          ],
-          "genre": [
-            "kolektivní monografie"
-          ],
-          "place": [
-            "Praha :"
-          ],
-          "version": [
-            "0"
-          ],
-          "subject": [
-            "veterinární patologie",
-            "veterinární lékařství",
-            "nemoci domácích zvířat",
-            "zájmová zvířata",
-            "ptáci",
-            "Ptáci"
-          ]
-        },
-        "control": {
-          "sourcerecordid": [
-            "990002967050109904"
-          ],
-          "recordid": [
-            "alma990002967050109904"
-          ],
-          "sourceid": "alma",
-          "originalsourceid": [
-            "000296705-JCU01"
-          ],
-          "sourcesystem": [
-            "ILS"
-          ],
-          "sourceformat": [
-            "MARC21"
-          ],
-          "score": [
-            "1.2893891"
-          ],
-          "isDedup": false
-        },
-        "addata": {
-          "aulast": [
-            "Knotek"
-          ],
-          "aufirst": [
-            "Zdeněk"
-          ],
-          "auinit": [
-            "Z"
-          ],
-          "au": [
-            "Knotek, Zdeněk"
-          ],
-          "addau": [
-            "Doneley, Bob",
-            "Dorrestein, G. M.",
-            "Dvořáková, Radka",
-            "Gartrell, Brett",
-            "Grymová, Veronika",
-            "Häbich, Annett-Carolin",
-            "Hájková, Pavlína",
-            "Halán, Miloš",
-            "Johnson, Robert",
-            "Knotková, Zora",
-            "Kolářová, Lada",
-            "Ptáček, Martin",
-            "Simandlová, Martina",
-            "Trhoňová, Veronika",
-            "Vaidlová, Helena",
-            "Vlašín, Mojmír",
-            "Vrbasová, Lenka",
-            "Zijun, Wu",
-            "Profi Press (vydavatelství)"
-          ],
-          "creatorfull": [
-            "$$NKnotek, Zdeněk$$LKnotek$$FZdeněk$$Rauthor"
-          ],
-          "contributorfull": [
-            "$$NDoneley, Bob$$LDoneley$$FBob$$Rcontributor",
-            "$$NDorrestein, G. M.$$Rcontributor",
-            "$$NDvořáková, Radka$$Rcontributor",
-            "$$NGartrell, Brett$$Rcontributor",
-            "$$NGrymová, Veronika$$Rcontributor",
-            "$$NHäbich, Annett-Carolin$$Rcontributor",
-            "$$NHájková, Pavlína$$Rcontributor",
-            "$$NHalán, Miloš$$Rcontributor",
-            "$$NJohnson, Robert$$Rcontributor",
-            "$$NKnotková, Zora$$Rcontributor",
-            "$$NKolářová, Lada$$Rcontributor",
-            "$$NPtáček, Martin$$Rcontributor",
-            "$$NSimandlová, Martina$$Rcontributor",
-            "$$NTrhoňová, Veronika$$Rcontributor",
-            "$$NVaidlová, Helena$$Rcontributor",
-            "$$NVlašín, Mojmír$$Rcontributor",
-            "$$NVrbasová, Lenka$$Rcontributor",
-            "$$NZijun, Wu$$Rcontributor"
-          ],
-          "addtitle": [
-            "Ptáci"
-          ],
-          "date": [
-            "2026"
-          ],
-          "isbn": [
-            "978-80-88306-37-5"
-          ],
-          "notes": [
-            "Obsahuje bibliografii a rejstřík"
-          ],
-          "cop": [
-            "Praha"
-          ],
-          "pub": [
-            "Profi Press, s.r.o."
-          ],
-          "oclcid": [
-            "(cz-cbkju)000296705",
-            "(aleph)296705jcu01"
-          ],
-          "edition": [
-            "První vydání"
-          ],
-          "seriestitle": [
-            "Veterinářství"
-          ],
-          "format": [
-            "book"
-          ],
-          "genre": [
-            "book"
-          ],
-          "ristype": [
-            "BOOK"
-          ],
-          "btitle": [
-            "Nemoci zvířat zájmových chovů. Ptáci"
-          ]
-        },
-        "sort": {
-          "title": [
-            "Nemoci zvířat zájmových chovů. Ptáci /"
-          ],
-          "author": [
-            "Knotek, Zdeněk, 1956-"
-          ],
-          "creationdate": [
-            "2026"
-          ]
-        },
-        "facets": {
-          "frbrtype": [
-            "6"
-          ]
-        }
-      },
-      "delivery": {
-        "bestlocation": {
-          "isValidUser": true,
-          "organization": "420CARDS_JCU",
-          "libraryCode": "AK",
-          "availabilityStatus": "unavailable",
-          "subLocation": "AK (zaměstnanecká výpujčka)",
-          "subLocationCode": "AKZAM",
-          "mainLocation": "Academic Library of the University of South Bohemia",
-          "callNumber": "",
-          "callNumberType": "#",
-          "holdingURL": "OVP",
-          "adaptorid": "ALMA_01",
-          "ilsApiId": "990002967050109904",
-          "holdId": "2246480110009904",
-          "holKey": "HoldingResultKey [mid=2246480110009904, libraryId=112771190009904, locationCode=AKZAM, callNumber=null]",
-          "matchForHoldings": [
-            {
-              "matchOn": "MainLocation",
-              "holdingRecord": "852##b"
-            }
-          ],
-          "stackMapUrl": "",
-          "relatedTitle": null,
-          "translateRelatedTitle": null,
-          "yearFilter": null,
-          "volumeFilter": null,
-          "singleUnavailableItemProcessType": null,
-          "boundWith": false,
-          "@id": "_:0"
-        },
-        "holding": [
-          {
-            "isValidUser": true,
-            "organization": "420CARDS_JCU",
-            "libraryCode": "AK",
-            "availabilityStatus": "unavailable",
-            "subLocation": "AK (zaměstnanecká výpujčka)",
-            "subLocationCode": "AKZAM",
-            "mainLocation": "Academic Library of the University of South Bohemia",
-            "callNumber": "",
-            "callNumberType": "#",
-            "holdingURL": "OVP",
-            "adaptorid": "ALMA_01",
-            "ilsApiId": "990002967050109904",
-            "holdId": "2246480110009904",
-            "holKey": "HoldingResultKey [mid=2246480110009904, libraryId=112771190009904, locationCode=AKZAM, callNumber=null]",
-            "matchForHoldings": [
-              {
-                "matchOn": "MainLocation",
-                "holdingRecord": "852##b"
-              }
-            ],
-            "stackMapUrl": "",
-            "relatedTitle": null,
-            "translateRelatedTitle": null,
-            "yearFilter": null,
-            "volumeFilter": null,
-            "singleUnavailableItemProcessType": null,
-            "boundWith": false,
-            "@id": "_:0"
-          }
-        ],
-        "electronicServices": null,
-        "additionalElectronicServices": null,
-        "filteredByGroupServices": null,
-        "quickAccessService": null,
-        "deliveryCategory": [
-          "Alma-P"
-        ],
-        "serviceMode": [
-          "ovp"
-        ],
-        "availability": [
-          "unavailable"
-        ],
-        "availabilityLinks": [
-          "detailsgetit1"
-        ],
-        "availabilityLinksUrl": [],
-        "displayedAvailability": null,
-        "displayLocation": true,
-        "additionalLocations": false,
-        "titleRequestableAtItemLevel": false,
-        "physicalItemTextCodes": null,
-        "feDisplayOtherLocations": false,
-        "almaInstitutionsList": [],
-        "recordInstitutionCode": null,
-        "recordOwner": "420CARDS_JCU",
-        "hasFilteredServices": null,
-        "digitalAuxiliaryMode": false,
-        "digitalAuxiliaryThumbnail": false,
-        "hideResourceSharing": false,
-        "sharedDigitalCandidates": null,
-        "consolidatedCoverage": null,
-        "electronicContextObjectId": null,
-        "almaOpenurl": null,
-        "GetIt1": [
-          {
-            "category": "Alma-P",
-            "links": [
-              {
-                "isLinktoOnline": false,
-                "getItTabText": "service_getit",
-                "adaptorid": "ALMA_01",
-                "ilsApiId": "990002967050109904",
-                "link": "OVP",
-                "inst4opac": "420CARDS_JCU",
-                "displayText": null,
-                "@id": "_:0"
-              }
-            ]
-          }
-        ],
-        "physicalServiceId": null,
-        "link": [
-          {
-            "@id": ":_0",
-            "linkType": "thumbnail",
-            "linkURL": "https://proxy-euf.hosted.exlibrisgroup.com/exl_rewrite/books.google.com/books?bibkeys=ISBN:9788088306375,OCLC:,LCCN:&jscmd=viewapi&callback=updateGBSCover",
-            "displayLabel": "thumbnail"
-          },
-          {
-            "@id": ":_1",
-            "linkType": "thumbnail",
-            "linkURL": "https://cache.obalkyknih.cz/api/cover?multi={%22isbn%22:%22978-80-88306-37-5%22,%22nbn%22:%22%22}&type=medium&keywords=hledana%20fraze",
-            "displayLabel": "thumbnail"
-          }
-        ],
-        "hasD": null
-      },
-      "enrichment": {
-        "virtualBrowseObject": {
-          "isVirtualBrowseEnabled": false,
-          "callNumber": "",
-          "callNumberBrowseField": ""
-        },
-        "bibVirtualBrowseObject": {
-          "isVirtualBrowseEnabled": true,
-          "callNumber": "598.2",
+          "callNumber": "616-053.2",
           "callNumberBrowseField": "UNIVERSAL_DECIMAL_CLASSIFICATION"
         }
       }
@@ -2115,7 +2104,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -2423,7 +2412,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -2742,7 +2731,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -3064,7 +3053,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -3372,7 +3361,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -3702,7 +3691,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -4054,7 +4043,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -4362,7 +4351,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -4731,7 +4720,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -5273,7 +5262,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -5601,7 +5590,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -5911,7 +5900,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -6216,7 +6205,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -6527,7 +6516,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -6848,7 +6837,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -7155,7 +7144,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -7471,7 +7460,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -7791,7 +7780,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -8104,7 +8093,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893891"
+            "1.2893246"
           ],
           "isDedup": false
         },
@@ -8334,20 +8323,20 @@
     }
   ],
   "timelog": {
-    "BUILD_RESULTS_RETRIVE_FROM_DB": "255",
-    "CALL_SOLR_GET_IDS_LIST": "350",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "514",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "42",
-    "RETRIVE_FROM_DB_COURSE_INFO": "36",
-    "RETRIVE_FROM_DB_RECORDS": "112",
-    "RETRIVE_FROM_DB_RELATIONS": "28",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "441",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "73",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "974",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "2102",
+    "BUILD_RESULTS_RETRIVE_FROM_DB": "286",
+    "CALL_SOLR_GET_IDS_LIST": "995",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "594",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "49",
+    "RETRIVE_FROM_DB_COURSE_INFO": "37",
+    "RETRIVE_FROM_DB_RECORDS": "139",
+    "RETRIVE_FROM_DB_RELATIONS": "26",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "494",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "100",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1402",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "3286",
     "BUILD_BLEND_AND_CACHE_RESULTS": 0,
-    "BUILD_COMBINED_RESULTS_MAP": 3067,
-    "COMBINED_SEARCH_TIME": 3104,
+    "BUILD_COMBINED_RESULTS_MAP": 4264,
+    "COMBINED_SEARCH_TIME": 4301,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8357,7 +8346,7 @@
       "values": [
         {
           "value": "cze",
-          "count": "110072"
+          "count": "110071"
         },
         {
           "value": "eng",
@@ -8455,7 +8444,7 @@
       "values": [
         {
           "value": "books",
-          "count": "185089"
+          "count": "185088"
         }
       ]
     },
@@ -8476,11 +8465,11 @@
         },
         {
           "value": "angličtina",
-          "count": "2023"
+          "count": "2020"
         },
         {
           "value": "čeština",
-          "count": "1924"
+          "count": "1922"
         },
         {
           "value": "19.-20. století",
@@ -8496,11 +8485,11 @@
         },
         {
           "value": "hydrobiologie",
-          "count": "1488"
+          "count": "1487"
         },
         {
           "value": "němčina",
-          "count": "1468"
+          "count": "1467"
         },
         {
           "value": "entomologie",
@@ -8532,7 +8521,7 @@
         },
         {
           "value": "ekologie",
-          "count": "1089"
+          "count": "1087"
         },
         {
           "value": "Czechia",
@@ -8549,11 +8538,15 @@
       "values": [
         {
           "value": "90 days back",
-          "count": "155"
+          "count": "184"
         },
         {
           "value": "30 days back",
-          "count": "47"
+          "count": "80"
+        },
+        {
+          "value": "07 days back",
+          "count": "33"
         }
       ]
     },
@@ -8562,7 +8555,7 @@
       "values": [
         {
           "value": "9904–112771190009904",
-          "count": "156738"
+          "count": "156737"
         },
         {
           "value": "9904–112771470009904",
@@ -8660,7 +8653,7 @@
       "values": [
         {
           "value": "available_p",
-          "count": "185089"
+          "count": "185088"
         },
         {
           "value": "open_access",
@@ -8677,7 +8670,7 @@
       "values": [
         {
           "value": "9904",
-          "count": "185089"
+          "count": "185088"
         },
         {
           "value": "9905",
