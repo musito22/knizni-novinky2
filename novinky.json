@@ -89,7 +89,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -451,7 +451,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -800,7 +800,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -1104,7 +1104,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -1398,7 +1398,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -1703,7 +1703,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -2104,7 +2104,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -2412,7 +2412,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -2731,7 +2731,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -3053,7 +3053,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -3361,7 +3361,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -3691,7 +3691,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -4043,7 +4043,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -4351,7 +4351,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -4720,7 +4720,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -5262,7 +5262,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -5590,7 +5590,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -5900,7 +5900,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -6205,7 +6205,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -6516,7 +6516,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -6837,7 +6837,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -7144,7 +7144,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -7460,7 +7460,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -7780,7 +7780,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -8093,7 +8093,7 @@
             "MARC21"
           ],
           "score": [
-            "1.2893246"
+            "1.2907476"
           ],
           "isDedup": false
         },
@@ -8323,20 +8323,20 @@
     }
   ],
   "timelog": {
-    "BUILD_RESULTS_RETRIVE_FROM_DB": "286",
-    "CALL_SOLR_GET_IDS_LIST": "995",
-    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "594",
-    "RETRIVE_COLLECTION_DISCOVERY_INFO": "49",
-    "RETRIVE_FROM_DB_COURSE_INFO": "37",
-    "RETRIVE_FROM_DB_RECORDS": "139",
-    "RETRIVE_FROM_DB_RELATIONS": "26",
-    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "494",
-    "SET_AVAILABILTY_HOLDING_DEDUPS": "100",
-    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1402",
-    "PRIMA_LOCAL_SEARCH_TOTAL": "3286",
+    "BUILD_RESULTS_RETRIVE_FROM_DB": "308",
+    "CALL_SOLR_GET_IDS_LIST": "1358",
+    "PRIMA_LOCAL_SEARCH_SET_AVALIABILITY": "839",
+    "RETRIVE_COLLECTION_DISCOVERY_INFO": "46",
+    "RETRIVE_FROM_DB_COURSE_INFO": "38",
+    "RETRIVE_FROM_DB_RECORDS": "142",
+    "RETRIVE_FROM_DB_RELATIONS": "34",
+    "SET_AVAILABILTY_GET_LIBRARY_DETAILS": "732",
+    "SET_AVAILABILTY_HOLDING_DEDUPS": "107",
+    "PRIMA_LOCAL_INFO_FACETS_BUILD_DOCS_HIGHLIGHTS": "1313",
+    "PRIMA_LOCAL_SEARCH_TOTAL": "3830",
     "BUILD_BLEND_AND_CACHE_RESULTS": 0,
-    "BUILD_COMBINED_RESULTS_MAP": 4264,
-    "COMBINED_SEARCH_TIME": 4301,
+    "BUILD_COMBINED_RESULTS_MAP": 4968,
+    "COMBINED_SEARCH_TIME": 5019,
     "PROCESS_COMBINED_RESULTS": 0,
     "FEATURED_SEARCH_TIME": 0
   },
@@ -8542,7 +8542,7 @@
         },
         {
           "value": "30 days back",
-          "count": "80"
+          "count": "78"
         },
         {
           "value": "07 days back",
